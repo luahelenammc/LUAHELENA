@@ -32,10 +32,10 @@ flowchart TD
 
 ## Estrutura para manutenção
 
-- `index.html) é a porta de entrada do domínio.
-- `ia/) e `moonsource/) mantêm superfícies próprias, com rotas e idiomas específicos.
-- `papers/), `moonverse/) e `beacon/) agrupam projetos editoriais e de conhecimento.
-- `.github/workflows/) contém automações de manutenção. Alguns subprojetos têm seus próprios arquivos de orientação e etapas.
+- `index.html` é a porta de entrada do domínio.
+- `ia/` e `moonsource/` mantêm superfícies próprias, com rotas e idiomas específicos.
+- `papers/`, `moonverse/` e `beacon/` agrupam projetos editoriais e de conhecimento.
+- `.github/workflows/` contém automações de manutenção. Alguns subprojetos têm seus próprios arquivos de orientação e etapas.
 
 Para uma prévia estática local, execute na raiz do repositório:
 
@@ -43,7 +43,7 @@ Para uma prévia estática local, execute na raiz do repositório:
 python3 -m http.server 8000
 ```
 
-Abra `http://localhost:8000/). O site usa caminhos a partir da raiz e alguns recursos externos; a prévia local pode diferir do domínio publicado. Não há manifesto de build na raiz: consulte o README ou workflow do subprojeto antes de adotar um comando específico. Este README não altera as configurações de publicação do GitHub Pages.
+Abra `http://localhost:8000/`. O site usa caminhos a partir da raiz e alguns recursos externos; a prévia local pode diferir do domínio publicado. Não há manifesto de build na raiz: consulte o README ou workflow do subprojeto antes de adotar um comando específico. Este README não altera as configurações de publicação do GitHub Pages.
 
 ## Autoria e atribuição
 
