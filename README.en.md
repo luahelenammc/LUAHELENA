@@ -32,10 +32,10 @@ flowchart TD
 
 ## Maintenance
 
-- `index.html) is the domain's entry point.
-- `ia/) and `moonsource/) maintain their own surfaces, routes, and language behavior.
-- `papers/), `moonverse/), and `beacon/) group editorial and knowledge projects.
-- `.github/workflows/) contains maintenance automation. Some subprojects have their own guidance and steps.
+- `index.html` is the domain's entry point.
+- `ia/` and `moonsource/` maintain their own surfaces, routes, and language behavior.
+- `papers/`, `moonverse/`, and `beacon/` group editorial and knowledge projects.
+- `.github/workflows/` contains maintenance automation. Some subprojects have their own guidance and steps.
 
 For a local static preview, run this from the repository root:
 
