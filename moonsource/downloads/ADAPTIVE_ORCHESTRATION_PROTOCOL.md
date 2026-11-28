@@ -1,11 +1,11 @@
 <!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
-# 🧬 Adaptive Orchestration Protocol — standalone public protocol
+# 🧬 Adaptive Orchestration Protocol — standalone protocol
 
 *Cross-surface execution routing and closure across Chat, Work and Codex*
 
-## Public Portable Edition · Version 6.7
+## Public Portable Edition · Version 6.8
 
 ## Meta
 
@@ -15,17 +15,17 @@
 - **professional context:** https://www.luahelena.com.br/ia/?lang=en
 - **website mirror:** https://www.luahelena.com.br/moonsource/downloads/ADAPTIVE_ORCHESTRATION_PROTOCOL.md
 - **public boundary:** standalone protocol; product and model calibration is date-sensitive and subordinate to the adapter boundary below; this document does not imply that the native adaptive-orchestration Personal Skill is installed
-- **status:** public portable protocol
-- **version:** 6.7
+- **status:** current public portable protocol
+- **version:** 6.8
 - **language:** English
-- **protocol semantics as of:** 2026-11-26
+- **protocol semantics as of:** 2026-11-28
 - **canonical identity migration:** 2026-09-27; formerly Chat–Work Routing Protocol, Chat–Work Router and Chat–Work; identity and paths changed while the 6.1 doctrine remained unchanged, under the repository naming/versioning rule
 - **product/model calibration boundary:** recheck dated adapter notes and official documentation before relying on volatile names, availability, limits, pricing, subagent controls or inheritance behavior
 - **primary implementation:** surface-neutral control-root routing across ChatGPT Chat, Work and Codex, where available
 - **Codex boundary:** optional execution capability; never assumed installed, enabled, available or desired
 - **governed dimensions:** execution profile, object geometry, control surface/root, execution surface/harness, root capability tier/model, behavioral fit, commitment geometry, reasoning effort, continuity/locality, delegation topology, execution envelope, operation mode, sprint envelope, budget survival, distillation, bounded exhaustiveness, auditable decision trace, model strategy adapter boundary, return closure and claim ceiling
-- **supersedes:** Adaptive Orchestration Protocol 6.6; version 6.7 preserves the existing routing laws and adds conditional copy-safe transport of essential evidence locators.
-- **MSL dependency:** Moon Source Language 5.1; the protocol remains independently versioned at 6.7.
+- **supersedes:** Adaptive Orchestration Protocol 6.7; version 6.8 preserves the existing routing laws and adds conditional Adaptive Resource Governance alongside copy-safe transport of essential evidence locators.
+- **MSL dependency:** Moon Source Language 5.1; the protocol remains independently versioned at 6.8.
 - **license:** CC BY 4.0; see [LICENSING.md](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/LICENSING.md)
 - **license URL:** https://creativecommons.org/licenses/by/4.0/
 - **creator:** Lua Helena Moon Martins Cardoso (Moon)
@@ -34,7 +34,7 @@
 
 ## Canonical identity and compatibility
 
-Adaptive Orchestration Protocol is the sole current semantic authority. Its former names were Chat–Work Routing Protocol, Chat–Work Router and Chat–Work. The old registry id chat-work-routing, Personal Skill slug chat-work-router, GitHub directory, adapter paths, package path and website mirror remain compatibility routes that point here. The 2026-09-27 identity migration itself did not create a semantic release: at that migration checkpoint the core remained 6.1, Astra was 1.6 and GPT-6 Sol/Luna was 1.3. Versions 6.2 and 6.3 are later semantic updates and do not retroactively change that lineage.
+Adaptive Orchestration Protocol is the sole current semantic authority. Its former names were Chat–Work Routing Protocol, Chat–Work Router and Chat–Work. The old registry id chat-work-routing, Personal Skill slug chat-work-router, GitHub directory, adapter paths, package path and website mirror remain compatibility routes that point to the canonical protocol. The 2026-09-27 identity migration itself did not create a semantic release: at that migration checkpoint the core remained 6.1, Astra was 1.6 and GPT-6 Sol/Luna was 1.3. Versions 6.2 and 6.3 are later semantic updates and do not retroactively change that lineage.
 
 ## Skeleton
 
@@ -124,7 +124,7 @@ The stable sentence is:
 
 > **The active control root understands, decomposes, routes and converges. Execution surfaces and delegated workers perform the work appropriate to their capabilities and authority. Cheap sufficient workers absorb reducible bulk; stronger or differently fitted executors receive only the irreducible execution, judgment or commitment delta. The designated root verifies and integrates; the human retains any decision or authority that requires the human.**
 
-The V4 line established tri-surface routing and object geometry. The later 4.x releases added distillation, connector-aware source transport, bounded exhaustiveness, calibrated frontier economics and auditable Decision Trace. V5.0 added optional Sprint Mode; V5.1 added model-specific strategy adapters; V5.2 added the GPT-6 Sol/Luna executor calibration and separated semantic tiers from named-model identity. V6.0 changed the routing unit itself by making delegation topology first-class. V6.1 completed that rebase at the surface layer: capability differences no longer imply either a human-operated model handoff or a ritual return to Chat when a competent current root can execute, delegate, converge and close internally. V6.2 adds Behavioral Fit as a separate routing constraint so a cognitively sufficient model can be side-routed when its observable execution behavior misses the task's acceptance boundary. V6.3 adds Commitment Geometry so a solution-defining choice can be probed, explored or routed to a suitable decision-maker before dependent work scales. V6.4 updates Chat model-availability calibration after the 2026-10-07 GPT-6 rollout without changing those routing laws. V6.5 distinguishes phase placement, protects resolved intent and strengthens evidence-bearing acceptance. V6.6 extends Behavioral Fit to collaboration at the control root, accounts for avoidable human rework, and makes behavioral calibration conditional and revisable. V6.7 adds copy-safe link transport and receiving-root verification for manual cross-surface continuity.
+The V4 line established tri-surface routing and object geometry. The later 4.x releases added distillation, connector-aware source transport, bounded exhaustiveness, calibrated frontier economics and auditable Decision Trace. V5.0 added optional Sprint Mode; V5.1 added model-specific strategy adapters; V5.2 added the GPT-6 Sol/Luna executor calibration and separated semantic tiers from named-model identity. V6.0 changed the routing unit itself by making delegation topology first-class. V6.1 completed that rebase at the surface layer: capability differences no longer imply either a human-operated model handoff or a ritual return to Chat when a competent current root can execute, delegate, converge and close internally. V6.2 adds Behavioral Fit as a separate routing constraint so a cognitively sufficient model can be side-routed when its observable execution behavior misses the task's acceptance boundary. V6.3 adds Commitment Geometry so a solution-defining choice can be probed, explored or routed to a suitable decision-maker before dependent work scales. V6.4 updates Chat model-availability calibration after the 2026-10-07 GPT-6 rollout without changing those routing laws. V6.5 distinguishes phase placement, protects resolved intent and strengthens evidence-bearing acceptance. V6.6 extends Behavioral Fit to collaboration at the control root, accounts for avoidable human rework, and makes behavioral calibration conditional and revisable. V6.7 adds copy-safe link transport and receiving-root verification for manual cross-surface continuity. V6.8 adds conditional, model-neutral portfolio governance for materially constrained shared pools while preserving single-run routing and the explicit Sprint gate.
 
 > **Escalate only the irreducible execution, judgment or commitment delta; return only the decision-bearing delta.**
 
@@ -334,6 +334,8 @@ run_state:
 > **Surface change does not imply budget reset.** A `REROUTE_SURFACE` outcome changes the executor, not the allowance source. Shared Work/Codex usage belongs in dated product calibration; the shared-pool concept is stable protocol law.
 
 Do not invent precise token forecasts or convert a UI percentage into a universal cost law. If exact usage data is visible, it may be recorded as evidence for that run without promoting it into protocol doctrine.
+
+When a shared pool spans overlapping runs, an optional portfolio-governance receipt may be recorded under that pool as defined in §7. It is absent for ordinary single-run or independent-pool execution; its absence preserves the legacy Run State behavior.
 
 ### 2.5 Task Requirements
 
@@ -794,6 +796,67 @@ A resource-constrained profile should first remove waste, not intelligence that 
 6. narrow high-capability bursts for the irreducible hard slice.
 
 The final item is governed by the Intelligence Distillation Ladder below. It is not a frontier-only instruction and does not authorize sending the whole task to a stronger tier.
+
+### Adaptive Resource Governance (ARG) overlay
+
+Adaptive Resource Governance (ARG) is a conditional portfolio-level overlay on this gate. Apply it when recurring demand or multiple consumers share a finite pool and the shared constraint could materially affect feasible scope, timing, or acceptance, unless authorized oversight explicitly requests an ARG audit. Incidental or immaterial overlap remains `not_applicable`. A single isolated run, independent pools, or no evidence of a shared pool leaves the existing Budget Survivability path unchanged.
+
+ARG does not add a setup or operation mode, scheduler, agent, Sprint, entitlement, execution profile, or control root. It does not dispatch work or grant itself authority. The existing control root remains responsible for the run; the existing Budget Survivability Gate still admits each run or phase; capability floor, domain authority, verification and acceptance remain binding. Sprint activation remains explicit under the Sprint Mode law.
+
+When applicable, add this optional, read-only snapshot/reference under the existing `run_state.resource_pools.<pool>` record. Keep the existing pool `state` and `members` fields. The nested receipt is never a separate writable per-run ledger. `ledger_ref` is an opaque, generic identifier for the one authoritative pool ledger; do not put credentials or private URLs in it. Only the acknowledged pool writer mutates that canonical ledger. Omit `portfolio_governance` when the overlay is not applicable.
+
+```yaml
+run_state:
+  resource_pools:
+    agentic:
+      state: shared
+      members: [surface_a, surface_b]
+      portfolio_governance:
+        status: not_applicable | active | unknown | stale | cutover_pending
+        ledger_ref: unknown
+        epoch: unknown
+        writer: unknown
+        revision: unknown
+        write_control: atomic_cas | cooperative_only | unknown
+        allocation_partition: not_required | prepartitioned | unknown
+        observed_at: unknown
+        refresh_rule: event_driven | source_defined | unknown
+        accounting:
+          unit: unknown
+          net_capacity: unknown
+          protected_reserve: unknown
+          overhead: unknown
+          outstanding_commitments: unknown
+          uncertainty_margin: unknown
+          free: unknown
+        grants: []
+        reset: unknown
+        cutover: unknown
+        source_status: SOURCE_DELTA | NO_SOURCE_DELTA | UNKNOWN
+        mission_status: ELIGIBLE_BACKLOG | NO_ELIGIBLE_MISSION | PAUSED | UNKNOWN
+```
+
+`active` requires current evidence for the pool epoch, one `ledger_ref` resolving to the authoritative pool ledger, one acknowledged writer, and enough same-unit accounting evidence to decide the proposed commitment. A writer may rely on atomic compare-and-swap (CAS), or use `cooperative_only` with a prepartitioned allocation and disclosed freeze. Without CAS, ceilings are cooperative commitments rather than hard caps; prose alone is not a lock. If neither coordination method can be established, use `unknown`. `unknown`, `stale` and `cutover_pending` are distinct conditions, not aliases for zero usage or for `not_applicable`. If any needed quantity, pool identity, epoch, ledger reference, writer or acknowledgement is unknown, stale, contradictory or uncomparable, make no new discretionary portfolio grant. Continue to use the ordinary per-run gate for an already active, authorized phase; do not claim that an unverified portfolio allocation is reserved. If the current task depends on a new shared-pool allocation, phase, wait, request an authoritative refresh or report the existing `BLOCKED_RESOURCE_CONDITION` outcome.
+
+For comparable quantities in one pool and epoch, let `R` be net capacity after confirmed consumption, `M` the protected reserve, `O` overhead, `C` outstanding commitments and `S` the uncertainty margin. Compute:
+
+```text
+free = max(0, R - M - O - C - S)
+```
+
+The pool owner sets the protected reserve; `M` includes any explicitly governed direct-human floor as part of that reserve, counted once. Overhead covers expected coordination, verification or retry burden only when it is not already included in a commitment or in `R`. `S` is a separately evidenced uncertainty buffer for remaining measurement or forecast uncertainty; it may be zero only when an authoritative reading or explicit policy supports zero. Outstanding commitments include acknowledged grants not yet consumed or released. Keep every term in a common evidenced unit; never normalize across incompatible resources or substitute a model/provider cost table for missing evidence. Qualitative Budget Survivability remains available when no comparable numeric basis exists, but it does not mint a portfolio grant.
+
+Use one writer for each pool epoch and one authoritative pool ledger referenced by every run-local snapshot. Other participants may propose work or report consumption, but only the acknowledged writer mutates the canonical ledger and records grants. A copied snapshot is evidence for routing, not a write surface or grant authority. With actual CAS support, each update names the expected epoch and revision and the backing ledger rejects an older snapshot atomically. Without CAS, `cooperative_only` is not technical enforcement: prepartition non-overlapping grants before concurrent work and freeze canonical-ledger edits during that work, then reconcile under one writer. If participants cannot honor this protocol or no reliable freeze exists, set `status: unknown` and make no new portfolio grant. A grant is explicit, scoped to a run or phase, bounded by an amount or qualitative envelope, and identified once so a retry cannot double-count it. A recommendation, inferred entitlement, unverified credit or apparent reset is not a grant.
+
+Refresh at each new admission and after material grant, consumption, release, interruption, reroute, reset or cutover evidence. Honor a source-defined freshness cadence when one exists. If the source provides no cadence, do not invent a timer or scheduler: require a fresh observation for a new grant and otherwise preserve `unknown` or `stale` status as evidence warrants.
+
+An epoch change requires an acknowledged cutover. The outgoing writer freezes the old epoch and records its final observed balance, reserve, overhead, open commitments and grant identifiers. The successor acknowledges that exact closing receipt, identifies the new epoch, and reconciles open claims before issuing grants. Until acknowledgment is recorded, set `status: cutover_pending` and issue no new portfolio grants. A reset does not silently roll unused capacity, grants or commitments forward. Preserve unresolved obligations as commitments or unknown liabilities until authoritative reconciliation.
+
+The optional portfolio ledger may record `DEFERRED_RESOURCE` when a work item is skipped for lack of a grant: no dispatch occurred, preserve the last verified checkpoint, and do not advance its work or source cursor or mark it resolved. Use the existing `WAIT_OR_REQUIRE_ADDITIONAL_ALLOWANCE` route outcome when a refresh or later allowance could reopen the item, or `BLOCKED_RESOURCE_CONDITION` when no evidenced resource route is available. After a valid grant has dispatched the item but before an executor receipt returns, record `ROUTED_PENDING`. When dispatch changes the execution surface, the existing route outcome is `REROUTE_SURFACE`; otherwise retain the established route decision. The same cursor remains on that item until its actual receipt and verification justify advancement. These are optional portfolio workflow/ledger states, not AOP route or acceptance states and not a new global status taxonomy.
+
+Keep source status separate from mission eligibility. `NO_SOURCE_DELTA` reports that an adequately checked source has no observed change; it does not erase an authorized, still-useful backlog or stop its eligible work. `NO_ELIGIBLE_MISSION` means no authorized, actionable item meets the current authority, dependency and resource conditions; preserve any deferred backlog and its re-entry condition. Neither status advances a cursor or proves completion. `PAUSED` work remains paused until an authorized resume, regardless of new headroom, cadence, reset, or source change. These are optional portfolio workflow states, not §18 acceptance states; do not confuse `NO_SOURCE_DELTA` with the existing acceptance state `NO_DELTA`. At closure use the existing §18 acceptance states: a required deferred delta is `PARTIAL_NEW_EXECUTION_REQUIRED` when re-entry is available, or `BLOCKED_EXTERNAL_CONDITION` when the resource boundary prevents a truthful route. If Sprint is independently active, place a resource-deferred item in its existing `docket.deferred`; ARG does not activate Sprint or create a new docket.
+
+Detailed accounting rules, evidence limits and synthetic examples are in [Adaptive Resource Governance](docs/ADAPTIVE_RESOURCE_GOVERNANCE.md). Regression scenarios and expected invariants are in [ARG regression design](docs/ARG_REGRESSION_DESIGN.md).
 
 ### Sprint Mode law
 
@@ -1726,7 +1789,7 @@ The smallest unresolved delta determines re-entry. A Sprint overlay does not car
 
 ## 22. Lifecycle and succession
 
-- Adaptive Orchestration Protocol 6.7 is the current public release;
+- Adaptive Orchestration Protocol 6.8 is the current public release;
 - 6.5 remains recoverable through Git history and records phase placement, intent preservation and evidence-bearing acceptance;
 - 6.3 supersedes 6.2 by adding Commitment Geometry while preserving the Behavioral Fit constraint from 6.2, the surface continuity/control-root neutrality from 6.1 and the Delegation-First orchestration from 6.0;
 - 6.2 remains recoverable through Git history and records Behavioral Fit as a separate routing constraint;
@@ -1737,7 +1800,7 @@ The smallest unresolved delta determines re-entry. A Sprint overlay does not car
 - the 5.x line remains recoverable through Git history and records Sprint, Decision Sprint, adapter-boundary and GPT-6 executor-calibration maturation;
 - earlier 4.x releases remain historical lineage recoverable through Git history;
 - this repository exposes one canonical Adaptive Orchestration file; website delivery is a separate compatibility mirror and must be synchronized after the canonical body passes validation;
-- MSL is currently 5.1; Adaptive Orchestration remains independently versioned at 6.7;
+- MSL is currently 5.1; Adaptive Orchestration remains independently versioned at 6.8;
 - the optional Astra Strategy Adapter is subordinate, dated and replaceable; it cannot override this canonical body;
 - the GPT-6 Sol/Luna Strategy Adapter is subordinate, dated and replaceable; it calibrates current executor and subagent choices without turning model names or API economics into stable protocol law;
 - Sprint Mode remains optional, explicitly activated and ephemeral; it is not a native product feature, allowance/reset detector or persistent profile field;
@@ -1783,7 +1846,7 @@ The smallest unresolved delta determines re-entry. A Sprint overlay does not car
 
 Attach or paste this file into ChatGPT and say:
 
-> Use Adaptive Orchestration Protocol 6.7. Start in AUTO setup unless I provide a named Execution Profile. Treat the surface I am already using as the candidate control root. Preserve that root when it can complete and verify the objective; do not require Chat as the universal starting or return surface. Observe Chat, Work and Codex availability separately from enablement; Codex is optional and must not be assumed. Resolve control surface/root, execution surface/harness, root model/tier, behavioral fit, commitment geometry, reasoning effort and delegation topology as separate dimensions. Define the sovereign object in plain language and use the smallest topology that can complete and verify the delta. Before scaling work behind a materially open, costly-to-reverse solution choice, apply the Decision Commitment Gate; probe, branch, side-route or up-route only when it lowers total work to acceptance. Before asking me to switch surfaces, try direct completion, available tools, internal delegation and bounded cross-surface execution with the current root retained. Show a compact Route Card for non-trivial work. Run Budget Survivability before expensive sustained work, frontier execution or physical fanout. Use Context Diet, checkpoints and transport capsules. Route execution, judgment and commitment independently; escalate only the irreducible delta and return only decision-bearing evidence. When source-backed work is involved, preserve authority, freshness, mutation scope, readback and fallback. After material executor return, perform Control-Root Postflight and independently refresh state before accepting or re-entering the route. Use the named Chat–Work Loop Profile only when Chat continuity is preferred or explicitly requested.
+> Use Adaptive Orchestration Protocol 6.8. Start in AUTO setup unless I provide a named Execution Profile. Treat the surface I am already using as the candidate control root. Preserve that root when it can complete and verify the objective; do not require Chat as the universal starting or return surface. Observe Chat, Work and Codex availability separately from enablement; Codex is optional and must not be assumed. Resolve control surface/root, execution surface/harness, root model/tier, behavioral fit, commitment geometry, reasoning effort and delegation topology as separate dimensions. Define the sovereign object in plain language and use the smallest topology that can complete and verify the delta. Before scaling work behind a materially open, costly-to-reverse solution choice, apply the Decision Commitment Gate; probe, branch, side-route or up-route only when it lowers total work to acceptance. Before asking me to switch surfaces, try direct completion, available tools, internal delegation and bounded cross-surface execution with the current root retained. Show a compact Route Card for non-trivial work. Run Budget Survivability before expensive sustained work, frontier execution or physical fanout. Use Context Diet, checkpoints and transport capsules. Route execution, judgment and commitment independently; escalate only the irreducible delta and return only decision-bearing evidence. Apply the optional ARG overlay only when recurring demand or multiple consumers share an evidenced finite pool whose constraint could materially affect scope, timing or acceptance, or when authorized oversight requests an audit. Require a single acknowledged writer and canonical ledger reference; unknown or stale values do not create numeric headroom. Preserve single-run behavior and the explicit Sprint gate. When source-backed work is involved, preserve authority, freshness, mutation scope, readback and fallback. After material executor return, perform Control-Root Postflight and independently refresh state before accepting or re-entering the route. Use the named Chat–Work Loop Profile only when Chat continuity is preferred or explicitly requested.
 
 Optional Sprint activation:
 

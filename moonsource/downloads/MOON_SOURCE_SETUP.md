@@ -15,7 +15,7 @@ The **Adaptive Preflight** described below is Moon Source Setup's specialization
 - **Language:** English-first portable; execution should follow the user's language.
 - **Status:** public · free to read · portable · platform-independent.
 - **Version:** 3.1.
-- **MSL:** 5.1 is the current public structural/context grammar.
+- **MSL:** 5.2 is the current public structural/context grammar.
 - **Canonical repository:** https://github.com/luahelenammc/Moon-Source
 - **Canonical path:** portables/setup/MOON_SOURCE_SETUP.md
 - **Moon Source public surface:** https://www.luahelena.com.br/moonsource/?lang=en
@@ -522,7 +522,7 @@ Recognize ordinary-language needs semantically:
 | “I have several documents and do not know which should be the source of truth.” | Responsibility Map |
 | “I have lots of material and do not know what structure it needs.” | Field-to-Form diagnostic |
 | “My instructions are huge, contradictory or stale.” | Source Hygiene |
-| “I need a reusable structure for this.” | MSL 5.1, but only after the field earns materialization |
+| “I need a reusable structure for this.” | MSL 5.2, including its visual projection law, but only after the field earns materialization |
 | “I need to move this context to another AI, person or thread.” | Responsibility Map plus MSL as needed |
 | “I have a recurring method and want AI to know when to apply it.” | Procedural Projection |
 | “I am adapting someone else’s method or resource.” | Credits & Attribution Ops |
