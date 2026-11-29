@@ -10,6 +10,7 @@ This repository contains the static pages and files for Lua Helena Moon Martins 
 
 - [AI work and project map — English](https://www.luahelena.com.br/ia/?lang=en) · [Português](https://www.luahelena.com.br/ia/?lang=pt)
 - [Moon Source × Moon Cortex atlas](https://www.luahelena.com.br/ia/atlas.html)
+- [Personalized AI setup across the Moon ecosystem](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md)
 - [Moon Source — English](https://www.luahelena.com.br/moonsource/?lang=en) · [Português](https://www.luahelena.com.br/moonsource/?lang=pt)
 - [Portable MSL](https://www.luahelena.com.br/moonsource/downloads/MOON_SOURCE_PUBLIC_PORTABLE_MSL.md) · [Canonical source](https://github.com/luahelenammc/Moon-Source/blob/main/portables/msl/MOON_SOURCE_LANGUAGE.md)
 - [Papers and articles](https://www.luahelena.com.br/papers/)
