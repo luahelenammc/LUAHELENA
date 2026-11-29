@@ -10,6 +10,7 @@ Este repositório contém as páginas e arquivos estáticos do site autoral de L
 
 - [Trabalho em IA e mapa de projetos — PT-BR](https://www.luahelena.com.br/ia/?lang=pt) · [English](https://www.luahelena.com.br/ia/?lang=en)
 - [Atlas Moon Source × Moon Cortex](https://www.luahelena.com.br/ia/atlas.html)
+- [Configuração personalizada de IA no ecossistema Moon](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md)
 - [Moon Source — PT-BR](https://www.luahelena.com.br/moonsource/?lang=pt) · [English](https://www.luahelena.com.br/moonsource/?lang=en)
 - [Portable MSL](https://www.luahelena.com.br/moonsource/downloads/MOON_SOURCE_PUBLIC_PORTABLE_MSL.md) · [Fonte canônica](https://github.com/luahelenammc/Moon-Source/blob/main/portables/msl/MOON_SOURCE_LANGUAGE.md)
 - [Papers e artigos](https://www.luahelena.com.br/papers/)
