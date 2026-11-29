@@ -127,59 +127,72 @@ permalink: /ia/pets/
   </main>
   <footer><div class="shell footer-inner"><span data-t="footer">Uma coleção autoral de Lua Helena Moon · 2026</span><a href="/ia/" data-language-link data-t="footerLink">Lua Helena · Arquitetura Contextual de IA</a></div></footer>
   <script>
-    (()=>{
-      const definitions={
-        kanto:{
-          src:'assets/pets/insignias-de-kanto-q85.webp',
-          frames:Array.from({length:8},(_,col)=>({row:1,col})),
-          durations:[120,120,120,120,120,120,120,220]
+    (() => {
+      const definitions = {
+        kanto: {
+          src: '/ia/pets/assets/pets/insignias-de-kanto-q85.webp',
+          frames: Array.from({ length: 8 }, (_, col) => ({ row: 1, col })),
+          durations: [120, 120, 120, 120, 120, 120, 120, 220]
         },
-        tama:{
-          src:'assets/pets/tama-q85.webp',
-          frames:Array.from({length:6},(_,col)=>({row:0,col})),
-          durations:[280,110,110,140,140,320]
+        tama: {
+          src: '/ia/pets/assets/pets/tama-q85.webp',
+          frames: Array.from({ length: 6 }, (_, col) => ({ row: 0, col })),
+          durations: [280, 110, 110, 140, 140, 320]
         },
-        keychain:{
-          src:'assets/pets/chaveirinho-q85.webp',
-          frames:Array.from({length:6},(_,col)=>({row:0,col})),
-          durations:[280,110,110,140,140,320]
+        keychain: {
+          src: '/ia/pets/assets/pets/chaveirinho-q85.webp',
+          frames: Array.from({ length: 6 }, (_, col) => ({ row: 0, col })),
+          durations: [280, 110, 110, 140, 140, 320]
         }
       };
-      const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-      const players=[...document.querySelectorAll('[data-pet]')].map(canvas=>{
-        const ctx=canvas.getContext('2d',{alpha:true});
-        const pet=definitions[canvas.dataset.pet];
-        const image=new Image();
-        let frameIndex=0,timer=0,visible=false;
-        const draw=()=>{
-          const frame=reduced.matches?{row:0,col:0}:pet.frames[frameIndex];
-          ctx.clearRect(0,0,canvas.width,canvas.height);
-          ctx.drawImage(image,frame.col*192,frame.row*208,192,208,0,0,canvas.width,canvas.height);
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const players = [...document.querySelectorAll('canvas[data-pet]')].map(canvas => {
+        const ctx = canvas.getContext('2d', { alpha: true });
+        const pet = definitions[canvas.dataset.pet];
+        if (!ctx || !pet) return { start() {}, stop() {} };
+
+        const image = new Image();
+        let frameIndex = 0;
+        let timer = 0;
+        const stop = () => {
+          window.clearTimeout(timer);
+          timer = 0;
         };
-        const stop=()=>{window.clearTimeout(timer);timer=0};
-        const tick=()=>{
+        const draw = () => {
+          if (!image.complete || !image.naturalWidth) return;
+          const frame = reduced.matches ? { row: 0, col: 0 } : pet.frames[frameIndex];
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(image, frame.col * 192, frame.row * 208, 192, 208, 0, 0, canvas.width, canvas.height);
+        };
+        const tick = () => {
           stop();
-          if(!image.complete||!visible||document.hidden||reduced.matches)return;
-          frameIndex=(frameIndex+1)%pet.frames.length;
+          if (!image.complete || !image.naturalWidth || document.hidden || reduced.matches) return;
+          frameIndex = (frameIndex + 1) % pet.frames.length;
           draw();
-          timer=window.setTimeout(tick,pet.durations[frameIndex]);
+          timer = window.setTimeout(tick, pet.durations[frameIndex]);
         };
-        const start=()=>{
+        const start = () => {
           stop();
-          if(!image.complete)return;
+          if (!image.complete || !image.naturalWidth) return;
           draw();
-          if(visible&&!document.hidden&&!reduced.matches)timer=window.setTimeout(tick,pet.durations[frameIndex]);
+          if (!document.hidden && !reduced.matches) {
+            timer = window.setTimeout(tick, pet.durations[frameIndex]);
+          }
         };
-        image.onload=start;
-        image.src=pet.src;
-        new IntersectionObserver(entries=>{
-          visible=entries[0].isIntersecting;
-          if(visible)start();else stop();
-        },{threshold:.15}).observe(canvas.closest('.pet-card'));
-        return {start,stop};
+
+        image.onload = start;
+        image.onerror = () => console.error('Mascot preview failed to load:', canvas.dataset.pet, image.src);
+        image.src = pet.src;
+        if (image.complete && image.naturalWidth) start();
+        return { start, stop };
       });
-      document.addEventListener('visibilitychange',()=>players.forEach(player=>document.hidden?player.stop():player.start()));
-      reduced.addEventListener?.('change',()=>players.forEach(player=>player.start()));
+
+      document.addEventListener('visibilitychange', () => {
+        players.forEach(player => document.hidden ? player.stop() : player.start());
+      });
+      const restart = () => players.forEach(player => player.start());
+      if (reduced.addEventListener) reduced.addEventListener('change', restart);
+      else if (reduced.addListener) reduced.addListener(restart);
     })();
   </script>
   <script>
