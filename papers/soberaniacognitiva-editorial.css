@@ -1591,3 +1591,26 @@ html {scroll-padding-top:5rem}
 }
 
 @media screen { #circulacao .spectrum-source { display:inline-flex; align-items:center; justify-content:center; min-width:1.5rem; min-height:1.5rem; margin:-.45rem -.45rem -.45rem -.22rem; color:#245a83; font-weight:800; text-decoration:none; } #circulacao .spectrum-source:hover { text-decoration:underline; } }
+
+/* PR-007 · circulation semantics v18 · 2026-11-29
+   Political palette remains unchanged. Non-political role colors encode the
+   nature of the interlocution, never inferred ideology or endorsement. */
+@media screen {
+  #circulacao .outreach-card[data-kind="comunitario"] {--card-accent:#007b70;--card-bg:#d8f3eb;--card-icon-bg:#a1e0d0}
+  #circulacao .outreach-card[data-kind="direitos-digitais"] {--card-accent:#69449a;--card-bg:#eee3fa;--card-icon-bg:#d6c0f0}
+  #circulacao .outreach-card[data-kind="pesquisa-aplicada"] {--card-accent:#0065a3;--card-bg:#def0fb;--card-icon-bg:#acd9f1}
+  #circulacao .outreach-card[data-kind="pesquisa-academica"] {--card-accent:#875300;--card-bg:#fff0c8;--card-icon-bg:#f6d991}
+  #circulacao .outreach-card[data-kind="imprensa"] {--card-accent:#8a4267;--card-bg:#fae9f1;--card-icon-bg:#efc6d9}
+  #circulacao .outreach-role {
+    display:inline-flex;align-items:center;max-width:100%;margin-top:.42rem;
+    padding:.24rem .5rem;border-radius:100px;border:1px solid var(--card-accent);
+    color:var(--card-accent);background:rgba(255,255,255,.68);
+    font:680 .7rem/1.35 var(--br-sans);overflow-wrap:anywhere;
+  }
+  #circulacao .outreach-card[data-kind="imprensa"] .outreach-person-context a {
+    color:var(--card-accent);text-underline-offset:.18em;
+  }
+}
+@media print {
+  #circulacao .outreach-role {display:inline-block;font-size:7pt;margin-top:.12cm}
+}
