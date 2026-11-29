@@ -176,19 +176,10 @@ permalink: /ia/pets/
           visible=entries[0].isIntersecting;
           if(visible)start();else stop();
         },{threshold:.15}).observe(card);
-        return {start,stop,draw};
+        return {start,stop,draw,setReduced:reducedMotion=>{manualPause=reducedMotion;syncControl();start()}};
       });
       document.addEventListener('visibilitychange',()=>players.forEach(player=>document.hidden?player.stop():player.start()));
-      reduced.addEventListener?.('change',event=>{
-        document.querySelectorAll('[data-motion-toggle]').forEach(button=>{
-          const card=button.closest('.pet-card');
-          const paused=event.matches;
-          card.classList.toggle('is-paused',paused);
-          button.setAttribute('aria-pressed',String(paused));
-          button.textContent=paused?'Retomar demonstração':'Pausar demonstração';
-        });
-        players.forEach(player=>event.matches?player.stop():player.start());
-      });
+      reduced.addEventListener?.('change',event=>players.forEach(player=>player.setReduced(event.matches)));
     })();
   </script>
 </body>
