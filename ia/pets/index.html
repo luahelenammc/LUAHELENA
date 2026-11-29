@@ -1,0 +1,138 @@
+---
+layout: null
+permalink: /ia/pets/
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11101d">
+  <meta name="author" content="Lua Helena Moon Martins Cardoso">
+  <meta name="description" content="Uma pequena biblioteca de mascotes animados personalizados para o modo Work. Veja as prévias e baixe as folhas de sprites.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lua Helena">
+  <meta property="og:title" content="Pets personalizados — Lua Helena">
+  <meta property="og:description" content="Mascotes animados para o modo Work: conheça cada criação e baixe sua folha de sprites em WebP.">
+  <meta property="og:url" content="https://www.luahelena.com.br/ia/pets/">
+  <link rel="canonical" href="https://www.luahelena.com.br/ia/pets/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <title>Pets personalizados — Lua Helena</title>
+  <style>
+    :root{color-scheme:dark;--bg:#11101d;--panel:#191725;--panel-raised:#201e30;--paper:#f5efe4;--muted:#bfb6d0;--soft:#938aa7;--gold:#edcc85;--violet:#af98ef;--cyan:#8bced8;--coral:#ff9a83;--line:#ffffff20;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:5px;border-radius:6px}::selection{background:#af98ef66;color:var(--paper)}.shell{width:min(1160px,calc(100% - 56px));margin-inline:auto}
+    .topbar{position:sticky;top:0;z-index:5;background:#11101de8;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.topbar-inner{min-height:76px;display:flex;align-items:center;gap:32px}.brand{font:500 22px/1 var(--serif);white-space:nowrap}.brand-mark{color:var(--gold);margin-right:9px}.nav{display:flex;align-items:center;gap:28px;margin-left:auto;color:var(--muted);font-size:14px}.nav a{padding:8px 0;transition:color .18s}.nav a:hover{color:var(--gold)}.back-link{font-size:13px;color:var(--soft);white-space:nowrap}.back-link:hover{color:var(--paper)}
+    .hero{padding:82px 0 54px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:460px;height:460px;right:-250px;top:-210px;border:1px solid #af98ef22;border-radius:50%;box-shadow:0 0 0 48px #af98ef09,0 0 0 96px #af98ef06;pointer-events:none}.eyebrow,.section-label{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before,.section-label:before{content:"";width:27px;height:1px;background:currentColor}.hero h1{max-width:850px;margin:24px 0 18px;font:500 clamp(44px,7vw,82px)/1.03 var(--serif);letter-spacing:-.045em}.hero h1 em{font-weight:400;color:var(--violet)}.hero-copy{max-width:690px;color:var(--muted);font-size:18px;line-height:1.7}.hero-foot{display:flex;gap:12px 30px;flex-wrap:wrap;margin-top:30px;color:var(--soft);font-size:13px}.hero-foot span{display:inline-flex;align-items:center;gap:9px}.hero-foot b{color:var(--paper);font-weight:600}.hero-foot i{width:5px;height:5px;border-radius:50%;background:var(--cyan)}
+    .collection{padding:22px 0 88px}.collection-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:24px}.collection-head h2,.how h2{margin:12px 0 0;font:500 clamp(30px,4vw,46px)/1.12 var(--serif);letter-spacing:-.025em}.collection-intro{max-width:410px;margin:0;color:var(--muted);font-size:14px}.pet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.pet-card{--accent:var(--violet);position:relative;display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:17px;overflow:hidden;background:var(--panel);transition:border-color .22s,transform .22s,background .22s}.pet-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent),transparent 42%);background:#1c1a29}.pet-card.kanto{--accent:var(--gold)}.pet-card.tama{--accent:var(--coral)}.pet-card.keychain{--accent:var(--cyan)}
+    .preview{height:270px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#ffffff0b,transparent 64%),#11101d;border-bottom:1px solid var(--line)}.preview-sprite{width:min(66%,255px);aspect-ratio:192/208;background-repeat:no-repeat;background-position:0 0;background-size:800% 1100%;image-rendering:auto}.preview-sprite--kanto{background-image:url("assets/pets/insignias-de-kanto-q85.webp")}.preview-sprite--tama{background-image:url("assets/pets/tama-q85.webp")}.preview-sprite--keychain{background-image:url("assets/pets/chaveirinho-q85.webp")}.preview-sprite--kanto.is-playing{animation:kanto-cycle 1.5s steps(8,end) infinite}.preview-sprite--tama.is-playing,.preview-sprite--keychain.is-playing{animation:six-cycle 1.25s steps(6,end) infinite}@keyframes kanto-cycle{from{background-position:0% 10%}to{background-position:100% 10%}}@keyframes six-cycle{from{background-position:0% 0%}to{background-position:71.4286% 0%}}.preview-tag{position:absolute;top:15px;left:16px;display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--line);border-radius:99px;background:#11101dcc;color:var(--muted);font-size:12px;letter-spacing:.06em}.preview-tag:before{content:"";width:6px;height:6px;background:var(--accent);border-radius:50%}.motion-control{position:absolute;right:14px;bottom:13px;min-height:42px;padding:8px 13px;border:1px solid #ffffff30;border-radius:99px;background:#11101dcc;color:var(--paper);font-size:14px;font-weight:600;cursor:pointer;transition:border-color .18s,color .18s,background .18s}.motion-control:hover{border-color:var(--accent);color:var(--accent);background:#11101df5}.motion-control[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+    .card-body{display:flex;flex:1;flex-direction:column;padding:22px 22px 20px}.card-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--soft);font-size:12px;letter-spacing:.11em;text-transform:uppercase}.card-meta .index{color:var(--accent);font-weight:700}.card-body h3{margin:13px 0 9px;font:500 27px/1.12 var(--serif);letter-spacing:-.02em}.card-body p{min-height:78px;margin:0;color:var(--muted);font-size:14px;line-height:1.65}.specs{display:flex;flex-wrap:wrap;gap:7px;margin:19px 0 20px}.specs span{padding:5px 9px;border:1px solid var(--line);border-radius:99px;color:#d8d0e3;font-size:12px}.card-actions{display:flex;gap:9px;margin-top:auto}.download{display:inline-flex;justify-content:center;align-items:center;min-height:46px;border-radius:9px;font-size:14px;font-weight:700;transition:background .18s,color .18s,border-color .18s;flex:1;background:var(--accent);color:#171522}.download:hover{background:var(--paper)}.download svg{width:16px;height:16px;margin-right:8px}.file-note{margin-top:11px;color:var(--soft);font-size:12px;text-align:center}
+    .how{padding:0 0 78px}.how-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;padding:30px;border:1px solid var(--line);border-radius:15px;background:#171523}.how h2{font-size:32px}.how p{margin:12px 0 0;color:var(--muted);font-size:14px}.how-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.how-step{padding:17px 18px;border-left:1px solid var(--violet);background:#ffffff05}.how-step b{display:block;margin-bottom:4px;color:var(--paper);font-size:13px}.how-step span{color:var(--muted);font-size:13px;line-height:1.55}
+    footer{border-top:1px solid var(--line);padding:24px 0 30px;color:var(--soft);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-inner a{color:var(--gold)}.skip-link{position:absolute;left:12px;top:10px;z-index:10;padding:10px 14px;background:var(--gold);color:var(--bg);transform:translateY(-160%)}.skip-link:focus{transform:none}
+    @media(max-width:900px){.pet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pet-card:last-child{grid-column:1/-1}.pet-card:last-child .card-body p{min-height:auto}.pet-card:last-child .preview{height:300px}}
+    @media(max-width:640px){.shell{width:calc(100% - 34px)}.topbar-inner{min-height:66px;gap:16px;flex-wrap:wrap;padding:12px 0}.brand{font-size:20px}.nav{order:3;width:100%;margin:0;gap:24px;overflow-x:auto;white-space:nowrap;padding:2px 0 4px}.back-link{margin-left:auto;font-size:12px}.hero{padding:56px 0 38px}.hero h1{font-size:clamp(43px,12vw,62px);margin:20px 0 14px}.hero-copy{font-size:16px}.hero-foot{gap:10px 18px}.collection{padding-bottom:62px}.collection-head{display:block;margin-bottom:20px}.collection-intro{margin-top:11px}.pet-grid{grid-template-columns:1fr;gap:14px}.pet-card:last-child{grid-column:auto}.pet-card:last-child .preview{height:270px}.preview{height:260px}.preview-sprite{width:min(64%,250px)}.card-body{padding:19px}.card-body p{min-height:0}.how{padding-bottom:54px}.how-panel{grid-template-columns:1fr;gap:22px;padding:22px}.how-steps{grid-template-columns:1fr}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pet-card,.motion-control,.download{transition:none}.pet-card:hover{transform:none}.preview-sprite.is-playing{animation-duration:2.4s}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="/ia/"><span class="brand-mark" aria-hidden="true">☾</span>Lua Helena</a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#colecao">Coleção</a>
+        <a href="#como-baixar">Como baixar</a>
+        <a href="/ia/">Arquitetura de IA</a>
+      </nav>
+      <a class="back-link" href="/ia/">Voltar ao site</a>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero shell" aria-labelledby="page-title">
+      <div class="eyebrow">Acervo aberto · Work Mode</div>
+      <h1 id="page-title">Pequenos companheiros para <em>dias de trabalho.</em></h1>
+      <p class="hero-copy">Uma biblioteca de mascotes personalizados que nasceram de símbolos, nostalgia e música. Conheça cada um em movimento e baixe a folha completa para guardar ou reutilizar.</p>
+      <div class="hero-foot" aria-label="Sobre os arquivos">
+        <span><i aria-hidden="true"></i><b>3 mascotes</b> na coleção</span>
+        <span><i aria-hidden="true"></i>Folhas completas em WebP transparente</span>
+        <span><i aria-hidden="true"></i>Prévia com controle de movimento</span>
+      </div>
+    </section>
+    <section class="collection shell" id="colecao" aria-labelledby="collection-title">
+      <div class="collection-head">
+        <div><div class="section-label">A coleção</div><h2 id="collection-title">Três jeitos de acompanhar.</h2></div>
+        <p class="collection-intro">As animações são prévias em loop. Use o botão para reproduzir ou pausar; o download entrega o arquivo completo do mascote.</p>
+      </div>
+      <div class="pet-grid">
+        <article class="pet-card kanto">
+          <div class="preview">
+            <span class="preview-tag">Coleção de emblemas</span>
+            <div class="preview-sprite preview-sprite--kanto" role="img" aria-label="Prévia animada das oito insígnias esmaltadas de Kanto"></div>
+            <button class="motion-control" type="button" aria-pressed="false" data-motion-toggle>Reproduzir animação</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="index">01 / KANTO</span><span>Insígnias</span></div>
+            <h3>Insígnias de Kanto</h3>
+            <p>Oito insígnias esmaltadas em movimento. Aqui, a própria coleção é o mascote: só emblemas, sem personagem adicional.</p>
+            <div class="specs"><span>8 insígnias</span><span>WebP transparente</span><span>Sprite v2</span></div>
+            <div class="card-actions"><a class="download" href="assets/pets/insignias-de-kanto-q85.webp" download="Insignias-de-Kanto-Work-Pet.webp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>Baixar mascote</a></div>
+            <div class="file-note">Folha completa · 1536 × 2288 px · WebP</div>
+          </div>
+        </article>
+        <article class="pet-card tama">
+          <div class="preview">
+            <span class="preview-tag">Nostalgia de bolso</span>
+            <div class="preview-sprite preview-sprite--tama" role="img" aria-label="Prévia animada do Tamagotchi Tama"></div>
+            <button class="motion-control" type="button" aria-pressed="false" data-motion-toggle>Reproduzir animação</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="index">02 / TAMA</span><span>Companhia retrô</span></div>
+            <h3>Tama</h3>
+            <p>Um Tamagotchi vermelho de bolso, com tela LCD clara e expressões pixeladas que mudam enquanto ele acompanha o trabalho.</p>
+            <div class="specs"><span>Anos 90</span><span>LCD pixelado</span><span>Sprite v2</span></div>
+            <div class="card-actions"><a class="download" href="assets/pets/tama-q85.webp" download="Tama-Work-Pet.webp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>Baixar mascote</a></div>
+            <div class="file-note">Folha completa · 1536 × 2288 px · WebP</div>
+          </div>
+        </article>
+        <article class="pet-card keychain">
+          <div class="preview">
+            <span class="preview-tag">Música em miniatura</span>
+            <div class="preview-sprite preview-sprite--keychain" role="img" aria-label="Prévia animada da guitarrinha-chaveiro com luzes coloridas"></div>
+            <button class="motion-control" type="button" aria-pressed="false" data-motion-toggle>Reproduzir animação</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="index">03 / SOM</span><span>Chaveiro musical</span></div>
+            <h3>Chaveirinho</h3>
+            <p>Uma guitarrinha roxa de bolso, com pequenas barras luminosas que piscam enquanto o mascote trabalha.</p>
+            <div class="specs"><span>Guitarra retrô</span><span>Luzes coloridas</span><span>Sprite v2</span></div>
+            <div class="card-actions"><a class="download" href="assets/pets/chaveirinho-q85.webp" download="Chaveirinho-Work-Pet.webp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>Baixar mascote</a></div>
+            <div class="file-note">Folha completa · 1536 × 2288 px · WebP</div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="how shell" id="como-baixar" aria-labelledby="how-title">
+      <div class="how-panel">
+        <div><div class="section-label">Arquivos</div><h2 id="how-title">O download é o mascote inteiro.</h2><p>Cada botão entrega a folha transparente completa em WebP, com os quadros organizados para o modo Work. As prévias desta página usam apenas um trecho curto para você conhecer o movimento.</p></div>
+        <div class="how-steps">
+          <div class="how-step"><b>01 · Escolha</b><span>Abra a prévia de qualquer mascote e pause quando quiser.</span></div>
+          <div class="how-step"><b>02 · Baixe</b><span>Toque em “Baixar mascote” para guardar o arquivo WebP completo.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span>Uma coleção autoral de Lua Helena Moon · 2026</span><a href="/ia/">Lua Helena · Arquitetura Contextual de IA</a></div></footer>
+  <script>
+    document.querySelectorAll('[data-motion-toggle]').forEach(button=>{
+      const sprite=button.parentElement.querySelector('.preview-sprite');
+      button.addEventListener('click',()=>{
+        const playing=button.getAttribute('aria-pressed')==='true';
+        sprite.classList.toggle('is-playing',!playing);
+        button.setAttribute('aria-pressed',String(!playing));
+        button.textContent=playing?'Reproduzir animação':'Pausar animação';
+      });
+    });
+  </script>
+</body>
+</html>
