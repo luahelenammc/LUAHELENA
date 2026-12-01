@@ -1,6 +1,6 @@
 # Lua Helena Moon — Human–AI Context Architecture
 
-Lua Helena Moon Martins Cardoso is a hospital psychologist, trained sociologist, and Human–AI Context Architect based in Limeira/SP, Brazil. She works with AI literacy, AI adoption, knowledge governance, living documentation, responsible AI, People Analytics, and human-centered context architecture.
+Lua Helena Moon Martins Cardoso is a hospital psychologist and Human–AI Context Architect with teacher training in Sociology based in Limeira/SP, Brazil. She works with AI literacy, AI adoption, knowledge governance, living documentation, responsible AI, People Analytics, and human-centered context architecture.
 
 ## Canonical professional page
 

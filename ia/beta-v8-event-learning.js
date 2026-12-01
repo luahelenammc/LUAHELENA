@@ -104,7 +104,7 @@ I investigate institutional reality, structure the context AI needs, and audit b
 Lua does not develop foundation models or perform technical infrastructure audits. Her work is contextual, institutional, linguistic, operational, and human-centered.
 
 ## Professional foundation
-Lua holds degrees in Psychology and Sociology, with postgraduate qualifications in Organizational Psychology and Institutional Psychopedagogy. As a hospital psychologist, she works in complex systems involving institutional workflows, multidisciplinary teams, sensitive information, and decisions that require accountability.
+Lua holds a degree in Psychology and has teacher training in Sociology, with postgraduate qualifications in Organizational Psychology and Institutional Psychopedagogy. As a hospital psychologist, she works in complex systems involving institutional workflows, multidisciplinary teams, sensitive information, and decisions that require accountability.
 
 ## Contact
 Email: luahelenammc@gmail.com
