@@ -249,7 +249,7 @@
     if (lang === 'en') return `# LUA HELENA MOON — HUMAN–AI CONTEXT ARCHITECTURE · V10 BETA
 
 ## Identity
-Lua Helena Moon Martins Cardoso — Human–AI Context Architect. Degrees in Psychology and Sociology, with postgraduate training in Organizational Psychology and Institutional Psychopedagogy. Hospital psychologist working in complex institutional systems. Based in Brazil and available for remote work.
+Lua Helena Moon Martins Cardoso — Human–AI Context Architect. Degree in Psychology and teacher training in Sociology, with postgraduate training in Organizational Psychology and Institutional Psychopedagogy. Hospital psychologist working in complex institutional systems. Based in Brazil and available for remote work.
 
 ## Core thesis
 AI can produce a convincing answer without it being true. I structure reliable sources, knowledge bases, authority, and responsible criteria so it can answer from solid ground, and I also audit whether the solution works in real operations and for people.
@@ -303,7 +303,7 @@ Professional surface: https://www.luahelena.com.br/ia/?lang=en
     return `# LUA HELENA MOON — ARQUITETURA DE CONTEXTO HUMANO–IA · V10 BETA
 
 ## Identidade
-Lua Helena Moon Martins Cardoso — Arquiteta de Contexto Humano–IA. Graduada em Psicologia e Sociologia, com pós-graduação em Psicologia Organizacional e Psicopedagogia Institucional. Psicóloga hospitalar atuando em sistemas institucionais complexos. Baseada no Brasil e disponível para trabalho remoto.
+Lua Helena Moon Martins Cardoso — Arquiteta de Contexto Humano–IA. Graduada em Psicologia, com formação pedagógica em Sociologia, com pós-graduação em Psicologia Organizacional e Psicopedagogia Institucional. Psicóloga hospitalar atuando em sistemas institucionais complexos. Baseada no Brasil e disponível para trabalho remoto.
 
 ## Tese central
 A IA pode produzir uma resposta convincente sem que ela seja verdadeira. Eu estruturo fontes, bases de conhecimento, autoridade e critérios responsáveis para que responda com base sólida, e audito também se a solução funciona no trabalho real e para as pessoas.
