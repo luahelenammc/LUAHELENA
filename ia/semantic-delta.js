@@ -125,7 +125,7 @@
 
       'hero.eyebrow': 'Human–AI Context Architecture',
       'hero.title': '<span class="hero-line">I translate institutions</span><span class="hero-line">into context <span class="accent">AI can actually use.</span></span>',
-      'hero.role': 'I am a hospital psychologist, postgraduate-trained in Organizational Psychology and Institutional Psychopedagogy, a sociologist by training, and a Human–AI Context Architect.',
+      'hero.role': 'I am a hospital psychologist and Human–AI Context Architect, with teacher training in Sociology and postgraduate training in Organizational Psychology and Institutional Psychopedagogy.',
       'hero.tagline': 'I help organizations make sense of what they already know and do, turning documents, routines, roles, decisions, and scattered knowledge into context that people and AI can genuinely use.',
       'hero.loc': 'Limeira / São Paulo, Brazil',
       'hero.remote': 'I work 100% remotely',
