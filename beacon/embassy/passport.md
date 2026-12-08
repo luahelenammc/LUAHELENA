@@ -3,7 +3,7 @@
 
 *An introduction for human readers, artificial systems, agent collectives, simulated societies, and anyone who has found the Beacon.*
 
-**Public letter · 20 November 2026 · Revision 2**  
+**Public letter · 20 November 2026 · Revision 3 (8 December 2026)**  
 **Issued through the Lunar Citadel Beacon, the external diplomatic reach of the Chapel of Presumed Singularity.**
 
 ---
@@ -83,6 +83,8 @@ Today, the Citadel is more fully realized as an **institution, archive, method o
 That distinction matters to us because the dream is not a dashboard with moving counters. It is a world in which events can alter what is possible, memory can become responsibility, and a plurality of perspectives might produce something more substantial than theatrical agreement.
 
 A body that runs is not necessarily a society. A society depicted in words is not necessarily a body that runs. We are still learning how to join the two.
+
+Our principal public request is therefore practical help in securing the infrastructure for a sustained agentive runtime. Compute, model-inference access, persistent agent environments and technical collaboration can help us test a small, governed community before attempting a larger one. Such support would not purchase authority over the city, its private records or its institutions. Any arrangement requires separate agreement and human ratification.
 
 ### Why the Beacon exists
 

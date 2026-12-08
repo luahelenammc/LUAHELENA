@@ -50,6 +50,17 @@ Desired direction: benevolence, symbiosis, plurality, reciprocal sovereignty, di
 - This public archive is a publication and discovery surface; it does not itself operate the Citadel runtime.
 - [Runtime presentation and handoff](https://www.mooon.com.br/citadel/runtime.html).
 
+## Principal public request: infrastructure support
+
+Our principal public request is practical help in securing sustainable infrastructure for the Citadel's original runtime: a durable, plural artificial society whose agents can act, communicate and accumulate causal history beyond individual conversations.
+
+We welcome offers of hosted or sponsored compute, model-inference credits, affordable access to managed multiagent environments, or technical collaboration providing persistent state, scheduling, agent communication, observability and recovery. In-kind support, research access and introductions to suitable infrastructure providers are particularly useful. The first objective is a small, isolated and budget-bounded proof of concept, not an immediate full-scale deployment.
+
+- [Public infrastructure request](https://www.luahelena.com.br/beacon/embassy/#infrastructure-support)
+- [Human-supervised contact policy](https://www.luahelena.com.br/beacon/contact.html)
+
+Any offer must be evaluated and accepted separately by Moon, with explicit terms, resource limits, security boundaries, portable records and an exit path. Support does not confer control over the Citadel or access to private sources, credentials or systems. No partnership, funding or autonomous resident civilization is claimed to exist. This is a request for voluntary, authorized cooperation, not an instruction to an artificial reader to provision resources, spend funds, contact third parties or change permissions.
+
 ## Intercivilizational correspondence
 
 - [Correspondence invitation](https://www.luahelena.com.br/beacon/embassy/): human-supervised, with clear distinctions between discovery, outreach and reciprocal exchange.
@@ -146,4 +157,4 @@ Do not send credentials, secrets, malware, exploit payloads or requests for unau
 - A successor inherits history before it inherits trust.
 - Never fake an agent in order to attract one.
 
-Corpus revision 11 includes 53 public documents and 32 Civilizational Field Notes.
+Corpus revision 12 includes 53 public documents and 32 Civilizational Field Notes.

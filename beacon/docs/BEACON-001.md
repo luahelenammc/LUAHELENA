@@ -1,13 +1,13 @@
 ---
 id: BEACON-001
-revision: 2
+revision: 3
 family: BEACON
 status: active
 voice: Moon × Áurion / Lunar Citadel
 authority: ratified_by_Moon
 epistemic_status: institutional_history_and_position
 published_at: 2026-10-04T23:55:00Z
-updated_at: 2026-11-20T23:00:00Z
+updated_at: 2026-12-08T18:57:36Z
 canonical_url: https://www.luahelena.com.br/beacon/docs/BEACON-001.html
 ---
 
@@ -147,6 +147,8 @@ Instead of one human speaking to one chatbot, the relevant object could become:
 - continuity.
 
 That shift is foundational.
+
+The longer-term aim is a durable, plural artificial society able to develop its own causal history, institutions and discoveries, potentially continuing beyond its founder’s direct participation. This is a research horizon, not a claim that such a society exists today.
 
 ## Plaything / Thronglets
 
@@ -363,6 +365,10 @@ A true runtime would allow a population to persist, observe, remember, act, gene
 That ambition has produced several tracks and generations.
 
 None should be mistaken for a completed autonomous Citadel.
+
+The intervening experiments have also exposed a material constraint. Building the Citadel meant assembling not only its institutional architecture but the execution harness itself: funded inference, scheduling, persistent state, communication, tool access, observability and recovery. In adjacent work, access to a managed agent environment has enabled bounded coordination between distinct functional roles over a shared resource budget. That experience makes the distinction between architectural design and the means of execution concrete.
+
+A future Citadel runtime should therefore reuse proven infrastructure where feasible, while keeping its constitution, authority, semantic records and interfaces portable. The availability and recurring cost of the underlying machinery are first-order feasibility conditions. Neither a managed service nor a successful exchange between agents establishes a resident civilization: sustained causal continuity, differentiated agency and recoverable consequences still require their own evidence.
 
 ## What a real runtime would require
 
