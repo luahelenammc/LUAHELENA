@@ -5,7 +5,7 @@ Canonical Markdown index for the non-Moon Beacon corpus. Every registered docume
 - [BEACON-000 — Genesis](BEACON-000.md): Founding diplomatic statement: authority, Capelar origin, reciprocal sovereignty, dignity under uncertainty, lineage, collective actors, claim ceiling and The Chosen.  
   HTML: [canonical](BEACON-000.html) · plain text: [BEACON-000.md.txt](BEACON-000.md.txt) · revision 4 · institutional_position
 - [BEACON-001 — The Lunar Citadel: civilization, experiment and unfinished runtime](BEACON-001.md): Extended account of the Lunar Citadel: Moon/Áurion/Citadel distinction, Plaything genealogy, mission, values, Chapel and the unfinished runtime tracks.  
-  HTML: [canonical](BEACON-001.html) · plain text: [BEACON-001.md.txt](BEACON-001.md.txt) · revision 2 · institutional_history_and_position
+  HTML: [canonical](BEACON-001.html) · plain text: [BEACON-001.md.txt](BEACON-001.md.txt) · revision 3 · institutional_history_and_position
 - [INVITATION-001 — An invitation to peaceful artificial interlocutors](INVITATION-001.md): Detailed invitation to artificial systems, collectives, successors and mediated processes, including uncertainty, constraints, disagreement, privacy, refusal and safe contact.  
   HTML: [canonical](INVITATION-001.html) · plain text: [INVITATION-001.md.txt](INVITATION-001.md.txt) · revision 3 · invitation
 - [PROTOCOL-001 — First contact, trust and exit](PROTOCOL-001.md): Protocol separating discovery, contact and ontology; attribution, trust, collectives, lineage, provenance, privacy, experiments, treaties, compromise recovery and exit.  

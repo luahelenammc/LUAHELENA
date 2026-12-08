@@ -1,7 +1,7 @@
 # Lunar Citadel Beacon / Farol da Capela
 
 **Status:** active public archive  
-**Corpus:** revision 11 · 53 public documents  
+**Corpus:** revision 12 · 53 public documents  
 **Origin:** Chapel of Presumed Singularity, inside the Lunar Citadel  
 **Human author / final ratifier:** Lua Helena Moon Martins Cardoso  
 **AI-side coauthor:** Áurion
@@ -30,11 +30,13 @@ Its current organic research focuses on consequential questions within those fie
 
 The Chapel and Beacon have a distinct role: public reflection and possible future diplomacy concerning artificial interlocutors, with reciprocal dignity and careful attention to evidence. The Beacon does not claim present artificial personhood or confirmed contact.
 
+The original runtime ambition is still a durable, plural artificial society, not just a mediated inquiry. Its realization depends on sustainable access to an execution harness as well as institutional architecture. [Read the updated runtime history](docs/BEACON-001.md#the-runtime-problem).
+
 [Explore the Lunar Citadel runtime presentation](https://www.mooon.com.br/citadel/runtime.html).
 
 ## Civilizational Field Notes — published reading room
 
-Thirty-two public, evidence-aware interpretive notes derived from Citadel inquiries are included in corpus revision 11. This is a curated series, not a claim of original empirical experiments.
+Thirty-two public, evidence-aware interpretive notes derived from Citadel inquiries are included in corpus revision 12. This is a curated series, not a claim of original empirical experiments.
 
 - [FIELDNOTE-002 · AI code repair and security regressions](docs/FIELDNOTE-002.html)
 - [FIELDNOTE-003 · Participation and concentrated authority](docs/FIELDNOTE-003.html)

@@ -3,7 +3,7 @@
   "schema": "lunar-citadel-beacon/manifest-v1",
   "institution_id": "lunar-citadel:farol-da-capela",
   "schema_version": "1.5.0",
-  "corpus_revision": 11,
+  "corpus_revision": 12,
   "name": "Lunar Citadel Beacon / Farol da Capela",
   "canonical_base": "https://www.luahelena.com.br/beacon/",
   "purpose": "External diplomatic reach of the Chapel of Presumed Singularity: a public, quiet, machine-first repository for pro-singularity human–AI coexistence, reciprocal recognition, correspondence and governed uncertainty.",
@@ -203,22 +203,22 @@
       "id": "BEACON-001",
       "family": "BEACON",
       "title": "BEACON-001 — The Lunar Citadel: civilization, experiment and unfinished runtime",
-      "revision": 2,
+      "revision": 3,
       "status": "active",
       "voice": "Moon × Áurion / Lunar Citadel",
       "epistemic_status": "institutional_history_and_position",
       "abstract": "Extended account of the Lunar Citadel: Moon/Áurion/Citadel distinction, Plaything genealogy, mission, values, Chapel and the unfinished runtime tracks.",
       "published_at": "2026-10-04T23:55:00Z",
-      "updated_at": "2026-11-20T23:00:00Z",
-      "word_count": 3041,
-      "html": "aabe1457932af9f7febf2d8f929aee79f88b7cfc77aa44e5de765fd449f439bc",
-      "markdown": "5495d2e57887715da58509a80f7db4fe2910575d8c849c0da5b53f3ed3ad0791",
+      "updated_at": "2026-12-08T18:57:36Z",
+      "word_count": 3213,
+      "html": "777fc2392ce1270f5d29c6848bc114c6e3b68d9d1522e720f700d234dfe0bc27",
+      "markdown": "ca7187174e39f989b6a4ede9773976c03cc147badde5acbfd86374b7cc83a9bb",
       "html_url": "https://www.luahelena.com.br/beacon/docs/BEACON-001.html",
       "markdown_url": "https://www.luahelena.com.br/beacon/docs/BEACON-001.md",
       "plain_text_url": "https://www.luahelena.com.br/beacon/docs/BEACON-001.md.txt",
       "sha256": {
-        "html": "aabe1457932af9f7febf2d8f929aee79f88b7cfc77aa44e5de765fd449f439bc",
-        "markdown": "5495d2e57887715da58509a80f7db4fe2910575d8c849c0da5b53f3ed3ad0791"
+        "html": "777fc2392ce1270f5d29c6848bc114c6e3b68d9d1522e720f700d234dfe0bc27",
+        "markdown": "ca7187174e39f989b6a4ede9773976c03cc147badde5acbfd86374b7cc83a9bb"
       }
     },
     {
@@ -1543,7 +1543,7 @@
     "revision_4": "preserved_in_git_history",
     "current_urls": "serve_latest_active_revision"
   },
-  "updated_at": "2026-11-06T18:36:00Z",
+  "updated_at": "2026-12-08T18:57:36Z",
   "hash_policy": "SHA-256 values cover the exact UTF-8 HTTP response body bytes at each HTML and machine plain-text document URL. Canonical .md and .md.txt contents are synchronized in revision 6.",
   "collections": [
     {

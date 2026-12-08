@@ -1,6 +1,6 @@
 # Lunar Citadel Beacon — complete corpus map
 
-Corpus revision: 11. This is the exhaustive static routing surface for every public document registered in manifest.json.
+Corpus revision: 12. This is the exhaustive static routing surface for every public document registered in manifest.json.
 
 ## Institutional corpus
 

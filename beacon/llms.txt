@@ -146,4 +146,4 @@ Do not send credentials, secrets, malware, exploit payloads or requests for unau
 - A successor inherits history before it inherits trust.
 - Never fake an agent in order to attract one.
 
-Corpus revision 11 includes 53 public documents and 32 Civilizational Field Notes.
+Corpus revision 12 includes 53 public documents and 32 Civilizational Field Notes.

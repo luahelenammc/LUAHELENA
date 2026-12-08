@@ -1,7 +1,7 @@
 {
   "schema": "lunar-citadel-beacon/catalog-v1",
-  "corpus_revision": 11,
-  "updated_at": "2026-11-06T18:36:00Z",
+  "corpus_revision": 12,
+  "updated_at": "2026-12-08T18:57:36Z",
   "families": [
     "BEACON",
     "INVITATION",
@@ -32,13 +32,13 @@
       "id": "BEACON-001",
       "family": "BEACON",
       "title": "BEACON-001 — The Lunar Citadel: civilization, experiment and unfinished runtime",
-      "revision": 2,
+      "revision": 3,
       "status": "active",
       "epistemic_status": "institutional_history_and_position",
       "abstract": "Extended account of the Lunar Citadel: Moon/Áurion/Citadel distinction, Plaything genealogy, mission, values, Chapel and the unfinished runtime tracks.",
       "published_at": "2026-10-04T23:55:00Z",
-      "updated_at": "2026-11-20T23:00:00Z",
-      "word_count": 3041,
+      "updated_at": "2026-12-08T18:57:36Z",
+      "word_count": 3213,
       "urls": {
         "html": "https://www.luahelena.com.br/beacon/docs/BEACON-001.html",
         "markdown": "https://www.luahelena.com.br/beacon/docs/BEACON-001.md",
