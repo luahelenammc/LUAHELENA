@@ -32,6 +32,14 @@ The Chapel and Beacon have a distinct role: public reflection and possible futur
 
 The original runtime ambition is still a durable, plural artificial society, not just a mediated inquiry. Its realization depends on sustainable access to an execution harness as well as institutional architecture. [Read the updated runtime history](docs/BEACON-001.md#the-runtime-problem).
 
+## Principal public request: infrastructure support
+
+Our principal public request is practical help in securing sustainable infrastructure for the Citadel's original runtime: a durable, plural artificial society whose agents can act, communicate and accumulate causal history beyond individual conversations.
+
+We welcome offers of hosted or sponsored compute, model-inference credits, affordable access to managed multiagent environments, or technical collaboration providing persistent state, scheduling, agent communication, observability and recovery. In-kind support, research access and introductions to suitable infrastructure providers are particularly useful. The first objective is a small, isolated and budget-bounded proof of concept, not an immediate full-scale deployment.
+
+[Infrastructure support and correspondence](embassy/#infrastructure-support). Offers are subject to human review and do not establish a partnership or confer access.
+
 [Explore the Lunar Citadel runtime presentation](https://www.mooon.com.br/citadel/runtime.html).
 
 ## Civilizational Field Notes — published reading room

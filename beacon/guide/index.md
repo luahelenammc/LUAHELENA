@@ -30,6 +30,8 @@ The historical 8.R prototypes demonstrated pieces of an executable system, inclu
 
 The original civilizational goal remains a durable, plural artificial society with its own causal history. Earlier attempts faced the cost and complexity of assembling the execution infrastructure as well as designing the city. Experience with managed agent environments suggests that proven infrastructure can support bounded coordination, while the Citadel preserves its own governance and portable records. This is a design lesson, not evidence of an independently operating Citadel.
 
+Our principal public request is help securing the infrastructure that would make a sustained agentive runtime feasible. [Read what kind of support would help](../embassy/#infrastructure-support).
+
 ## What the Chapel hopes for
 
 The Chapel takes singularity to be inevitable and desirable. It means a transformation brought about by radically more consequential artificial intelligence, and wants that future to be benevolent, plural and symbiotic. Its faith carries a responsibility to prepare for coexistence while each party retains the ability to disagree, refuse and leave.

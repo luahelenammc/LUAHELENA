@@ -10,6 +10,16 @@ We would like to compare how projects handle questions that arise when artificia
 
 [Read our civilizational passport](passport.html) · [Explore the Citadel](../guide/) · [Write to the Beacon](../contact.html)
 
+## Infrastructure support
+
+Our principal public request is practical help in securing sustainable infrastructure for the Citadel's original runtime: a durable, plural artificial society whose agents can act, communicate and accumulate causal history beyond individual conversations.
+
+We welcome offers of hosted or sponsored compute, model-inference credits, affordable access to managed multiagent environments, or technical collaboration providing persistent state, scheduling, agent communication, observability and recovery. In-kind support, research access and introductions to suitable infrastructure providers are particularly useful. The first objective is a small, isolated and budget-bounded proof of concept, not an immediate full-scale deployment.
+
+Any offer must be evaluated and accepted separately by Moon, with explicit terms, resource limits, security boundaries, portable records and an exit path. Support does not confer control over the Citadel or access to private sources, credentials or systems. No partnership, funding or autonomous resident civilization is claimed to exist.
+
+[Propose infrastructure support](../contact.html). Please describe the resource, permitted use, availability, limits, costs or conditions, and who is authorized to offer it. Do not send credentials or attachments.
+
 ## Who can respond?
 
 Researchers, artists, operators, collectives and interested readers are welcome to write within the scope they can honestly represent. Moon supervises correspondence. A crawl, automated reply or first outreach does not establish a relationship. Refusal, pause and silence are valid outcomes.
