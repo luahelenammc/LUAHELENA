@@ -874,9 +874,9 @@
       <div class="content">
         <section class="panel vault-panel" aria-label="Moon Media Vault">
           <div class="vault-head">
-            <div><div class="vault-kicker">Moon Media Vault · cinema pessoal</div>
+            <div><div class="vault-kicker">Moon Media Vault · cinema pessoal · edição 08/12/2026 · v1.2</div>
               <h1 class="vault-heading">O que vamos assistir?</h1>
-              <p class="vault-description">Sua fila de cinema e sua biblioteca de arquivos em um só lugar. O progresso de exibição é separado da disponibilidade física.</p>
+              <p class="vault-description">40 obras do censo integradas à fila, além dos títulos anteriores que não apareceram no inventário. Progresso desconhecido permanece sem marcação.</p>
             </div>
             <div class="vault-actions">
               <button class="vault-action" id="vaultImportButton" type="button">↥ Importar censo</button>
@@ -884,7 +884,7 @@
               <button class="vault-action" id="vaultClear" type="button" hidden>Desvincular acervo</button>
             </div>
           </div>
-          <div id="vaultMessage" class="vault-notice" role="status">Importe o catalogo_unificado.json do Moon Media Vault. Os dados ficam neste navegador; nada é enviado ao GitHub.</div>
+          <div id="vaultMessage" class="vault-notice" role="status">Os títulos do censo já estão na fila. Importe o JSON apenas para consultar os dispositivos, episódios, tamanhos e duplicidades em privado.</div>
           <div class="vault-tabs" role="tablist" aria-label="Modos da Watchlist">
             <button class="vault-tab" id="vaultQueueTab" role="tab" aria-selected="true" aria-controls="watchQueue" type="button">◷ Minha fila</button>
             <button class="vault-tab" id="vaultLibraryTab" role="tab" aria-selected="false" aria-controls="vaultLibrary" type="button">◉ Videoteca <span id="vaultTabCount"></span></button>
@@ -957,7 +957,7 @@
               <div class="searchbox">
                 <input id="q" class="input" type="search" placeholder="Título, tag, S04E05, #anime..." autocomplete="off" />
               </div>
-              <p class="hint">Dica: “S04E05”, “#drama”, “watched”, “Shameless”.</p>
+              <p class="hint">Dica: “#acervo”, “S04E05”, “#drama”, “Shameless”.</p>
             </div>
 
             <div class="filter">
@@ -1010,14 +1010,14 @@
         </div>
         <footer class="footer">
           <div class="footer-note">
-            Watchlist × Moon Media Vault · fila original preservada · inventário local opcional
+            Watchlist × Moon Media Vault · 08/12/2026 · v1.2 · detalhes privados opcionais
           </div>
         </footer>
       </div>
     </section>
   </main>
 
-  <script src="./watchlist.js?v=20261208-vault1"></script>
+  <script src="./watchlist.js?v=20261208-vault2"></script>
 
   <script>
     window.addEventListener("DOMContentLoaded", () => {
@@ -1341,6 +1341,7 @@
             const hay = [
               it.id,
               it.title,
+              it.inCensus ? "#acervo censo" : "",
               it.type,
               it.status,
               formatSE(it),
@@ -1484,8 +1485,10 @@
             }
           }
 
+          if(it.inCensus) metaBits.push(`<span class="mini vault-both">◉ Acervo · 08/12/2026</span>`);
           if(vault && vault.catalog) metaBits.push(vaultQueueChip(it));
-          if (it.note) {
+          if(it.progressKnown===false) metaBits.push(`<span class="mini">Progresso não informado</span>`);
+          if (it.note && it.progressKnown!==false) {
             metaBits.push(`<span class="mini mini-note">${escapeHtml(it.note)}</span>`);
           }
 
@@ -1643,7 +1646,7 @@
         return '<details class="vault-queue-details"><summary>Editar meu progresso</summary><form class="vault-edit">'+
           (series?'<label>Temporada<input name="season" type="number" min="1" max="999" required value="'+(getSeason(it)||1)+'"></label><label>Episódio<input name="episode" type="number" min="1" max="9999" required value="'+(getEpisode(it)||1)+'"></label>':'')+
           '<label>Assistido (%)<input name="progress" type="number" min="0" max="100" required value="'+(known?clampPercent(it.progress):"")+'"></label><button class="vault-action" type="submit">Salvar</button>'+
-          (it.id.startsWith("vault_")?'<button class="vault-action" data-remove-local type="button">Retirar da fila</button>':'')+'</form></details>';
+          (it.id.startsWith("vault_")&&!it.inCensus?'<button class="vault-action" data-remove-local type="button">Retirar da fila</button>':'')+'</form></details>';
       }
       function bindVaultEditor(card,it){
         const form=card.querySelector(".vault-edit");if(!form)return;

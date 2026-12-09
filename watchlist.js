@@ -588,6 +588,199 @@
 
   injectMobileChipLayoutPatch();
 
+
+  // Public title-only projection from 2026-12-08 census; private device data stays local.
+  const censusMatches = {"shameless":"e9a159f7a6e2763d229f","serial_experiments_lain":"29da9cbdee3dd64af0d1","chainsaw_man":"892168d9618f90f8a827","silent_witch":"d1f3de1fcd1f5ce55263","orange":"8651920609dcb37cf267","caligula":"c1ca6022b6e156f773c1","everything_everywhere_all_at_once":"8d035c9313818d4f3db0","the_florida_project":"20d03ce911a2bfe4a627"};
+  for (const item of rawItems) if(censusMatches[item.id]) item.inCensus=true;
+  const censusTitles = [
+  [
+    "869014a0fe6421d07e68",
+    "movie",
+    "A Procura da Felicidade"
+  ],
+  [
+    "bd1e2f0dd60724975873",
+    "movie",
+    "Avatar: The Legend of Aang (arquivo 2026)",
+    2026
+  ],
+  [
+    "2d186604a56a71c998ac",
+    "movie",
+    "Belladonna of Sadness",
+    1973
+  ],
+  [
+    "a3f11cbc5ba3f86ceda7",
+    "movie",
+    "Blink Twice",
+    2024
+  ],
+  [
+    "80c8b1f11295e7dfe155",
+    "series",
+    "Brave New World",
+    2020
+  ],
+  [
+    "0150a62c395e50c8ee91",
+    "movie",
+    "Call Me by Your Name",
+    2017
+  ],
+  [
+    "6000d57cc159f6fa1ed4",
+    "movie",
+    "Chernobyl: The Lost Tapes",
+    2022
+  ],
+  [
+    "cba850e5c1f6c1f8b3f8",
+    "movie",
+    "Coherence",
+    2013
+  ],
+  [
+    "341003a5ae45cb88b4fc",
+    "series",
+    "Cunk on Earth"
+  ],
+  [
+    "ff37d6fb58ee886cfaab",
+    "movie",
+    "Dia do Sim",
+    2021
+  ],
+  [
+    "2cb2f696196b55f22995",
+    "movie",
+    "Disclosure Day",
+    2026
+  ],
+  [
+    "33c06fb699d0246c2fb5",
+    "movie",
+    "Divertida Mente 2",
+    2024
+  ],
+  [
+    "5aa2fe73a0b9e1d35513",
+    "movie",
+    "Good Luck, Have Fun, Don’t Die",
+    2026
+  ],
+  [
+    "eccd6f0dbc35c760f1f7",
+    "movie",
+    "Harry Potter e a Pedra Filosofal",
+    2001
+  ],
+  [
+    "f72391c126f4f813820f",
+    "series",
+    "Interspecies Reviewers"
+  ],
+  [
+    "942107df068cf3c0cdd7",
+    "movie",
+    "Junk Head",
+    2017
+  ],
+  [
+    "b48560bd237ba9379165",
+    "movie",
+    "Midnight Special",
+    2016
+  ],
+  [
+    "ad8cc730abcd85e6fe76",
+    "movie",
+    "Monstros S.A."
+  ],
+  [
+    "777ea4cb3f5fcdbe8376",
+    "movie",
+    "Other Mommy",
+    2026
+  ],
+  [
+    "5a9c2105572302a805fd",
+    "movie",
+    "Red - Crescer é uma Fera",
+    2022
+  ],
+  [
+    "1a9f76fd1949d2dd4625",
+    "series",
+    "Rick and Morty"
+  ],
+  [
+    "d1dbe4d0f3c6990e257a",
+    "movie",
+    "Tarzan",
+    1999
+  ],
+  [
+    "4f7a1514dfaa30a40113",
+    "movie",
+    "The Adventures of Sharkboy and Lavagirl",
+    2005
+  ],
+  [
+    "9e7038259d99fb6b4d37",
+    "movie",
+    "The Big Sick",
+    2017
+  ],
+  [
+    "88ebc60307273fb55342",
+    "series",
+    "The Dragon Prince"
+  ],
+  [
+    "3b7d4b7b95602ecf7f9b",
+    "series",
+    "The Secret Lives of Animals"
+  ],
+  [
+    "816d3da0810d9e106156",
+    "movie",
+    "The Secret of NIMH",
+    1982
+  ],
+  [
+    "9209dcc43d2dc2253847",
+    "movie",
+    "The Starving Games",
+    2013
+  ],
+  [
+    "68be7d3e82177c4db5d0",
+    "movie",
+    "To Wong Foo Thanks For Everything, Julie Newmar",
+    1995
+  ],
+  [
+    "631f158ef61c32d1be0f",
+    "movie",
+    "Up - Altas Aventuras",
+    2009
+  ],
+  [
+    "1cbc61c6fd003c716ea6",
+    "movie",
+    "Valente",
+    2012
+  ],
+  [
+    "1728f17c2cec2deece55",
+    "movie",
+    "Viva - A Vida é uma Festa",
+    2018
+  ]
+];
+  rawItems.push(...censusTitles.map(([id,type,title,year])=>({id:'vault_'+id,type,title,yearHint:year||null,tags:year?['ano-'+year,'acervo']:['acervo'],access:'downloaded',progressKnown:false,inCensus:true})));
+
   const items = rawItems.map(normalizeItem);
 
   // =========================
@@ -661,7 +854,7 @@
   if(!queue||!Array.isArray(queue.added)||!queue.overrides||typeof queue.overrides!=="object")queue={added:[],overrides:{}};
   // Existing source remains authoritative unless a user explicitly changes an item in this browser.
   function queueItems(){
-    return [...rawItems,...queue.added.filter(r=>r&&/^vault_[a-f0-9]{20}$/.test(r.id)&&["movie","series"].includes(r.type)&&str(r.title))].map(r=>{
+    return [...rawItems,...queue.added.filter(r=>r&&!rawItems.some(base=>base.id===r.id)&&/^vault_[a-f0-9]{20}$/.test(r.id)&&["movie","series"].includes(r.type)&&str(r.title))].map(r=>{
       const o=Object.prototype.hasOwnProperty.call(queue.overrides,r.id)?queue.overrides[r.id]:null;
       const next={...r};
       if(o&&o.progressKnown===true){next.progressKnown=true;next.progress=Math.max(0,Math.min(100,Number(o.progress)||0));if(r.type==="series"){next.season=Math.max(1,Math.min(999,Number(o.season)||1));next.episode=Math.max(1,Math.min(9999,Number(o.episode)||1));delete next.currentSeason;delete next.currentEpisode;delete next.seriesProgress;}}
