@@ -398,6 +398,7 @@
   }
 
   function normalizeItem(raw) {
+    if (raw.progressKnown === false) return {...raw, status: raw.access || "need", watchSummary: "Progresso não informado.", note: raw.note || "Progresso não informado."};
     const progress = clampProgress(raw.progress ?? raw.currentEpisodeProgress ?? 0);
     const base = { ...raw, progress };
     const nextEpisode = raw.type === "series" ? getNextEpisode(base) : null;
@@ -596,6 +597,7 @@
   window.WATCHLIST_RELEASES = releases;
   window.WATCHLIST_SERIES_OVERVIEWS = seriesOverviews;
   window.WATCHLIST_RAW_ITEMS = rawItems;
+  window.WATCHLIST_NORMALIZE_ITEM = normalizeItem;
 
   // Helper público para debug rápido no console:
   window.getWatchState = function getWatchState(id) {
@@ -614,4 +616,92 @@
     "| schema:",
     "progress_driven_v2_mobile_patch"
   );
+})();
+
+// Moon Media Vault: projection and browser-only state. No personal inventory embedded.
+(function(){
+  const factory = function vaultFactory(storage, normalizeItem, rawItems) {
+  "use strict";
+  const vaultKey="moon.mediaVault.watchlist.v1", queueKey="moon.watchlist.local.v1";
+  const finite=n=>typeof n==="number"&&Number.isSafeInteger(n)&&n>=0;
+  const str=(x,max=250)=>typeof x==="string"?x.trim().slice(0,max):"";
+  const episodeList=x=>Array.isArray(x)?[...new Set(x.filter(e=>typeof e==="string"&&/^S\d{2,3}E\d{2,4}$/.test(e)))].sort():[];
+  const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+  const aliases={"caligula the ultimate cut":"caligula","shameless us":"shameless"};
+  const key=s=>aliases[norm(s)]||norm(s);
+  function project(input){
+    if(!input||!Array.isArray(input.works)||input.works.length>5000||!/^20\d{2}-\d{2}-\d{2}$/.test(input.as_of||""))throw Error("JSON inválido: esperado catálogo Moon Media Vault com obras e data de censo.");
+    if(!input.works.length)throw Error("Catálogo vazio. O inventário anterior foi preservado.");
+    const seen=new Set(), works=[];
+    for(const w of input.works){
+      if(!w||!["filme","serie"].includes(w.kind)||!str(w.title)||!/^[a-f0-9]{20}$/i.test(w.work_id||"")||seen.has(w.work_id)||!w.devices||typeof w.devices!=="object")throw Error("Registro de obra inválido ou duplicado.");
+      seen.add(w.work_id);
+      const devices={};
+      for(const name of ["pc","celular"]){
+        const d=w.devices[name]; if(!d)continue;
+        if(!finite(d.bytes)||!finite(d.videos)||!finite(d.subtitles))throw Error("Contagens inválidas no acervo.");
+        devices[name]={bytes:d.bytes,videos:d.videos,subtitles:d.subtitles,episodes:episodeList(d.episodes),archive_hint:d.archive_hint===true};
+      }
+      if(!Object.keys(devices).length)throw Error("Obra sem dispositivo reconhecido.");
+      const ds=Object.values(devices);
+      const bytes=ds.reduce((s,d)=>s+d.bytes,0);
+      if(!finite(bytes)||w.bytes!==bytes)throw Error("Tamanho inconsistente entre obra e dispositivos.");
+      const episodes=episodeList(ds.flatMap(d=>d.episodes));
+      works.push({work_id:w.work_id,title:str(w.title),kind:w.kind,year_hint:finite(w.year_hint)&&w.year_hint>=1800&&w.year_hint<=2100?w.year_hint:null,devices,bytes,episodes,watch_status:w.watch_status==="indicado_pela_pasta"?"indicado_pela_pasta":"desconhecido"});
+    }
+    const duplicate_candidates=(Array.isArray(input.duplicate_candidates)?input.duplicate_candidates:[]).filter(d=>d&&seen.has(d.work_id)&&finite(d.potential_redundant_bytes)).slice(0,50000).map(d=>({work_id:d.work_id,potential_redundant_bytes:d.potential_redundant_bytes,confidence:"nome e tamanho; hash não verificado"}));
+    const scopes=(Array.isArray(input.scopes)?input.scopes:[]).filter(s=>s&&["pc","celular"].includes(s.device)).map(s=>({device:s.device,status:str(s.status,100)}));
+    return {version:str(input.version,30),as_of:input.as_of,works,duplicate_candidates,scopes};
+  }
+  function read(k,fallback){try{return JSON.parse(storage?.getItem(k)||"null")??fallback}catch{return fallback}}
+  function write(k,v){try{if(!storage)return false;storage.setItem(k,JSON.stringify(v));return true}catch{return false}}
+  let catalog=null;
+  try{const saved=read(vaultKey,null);if(saved)catalog=project(saved)}catch{}
+  let queue=read(queueKey,{added:[],overrides:{}});
+  if(!queue||!Array.isArray(queue.added)||!queue.overrides||typeof queue.overrides!=="object")queue={added:[],overrides:{}};
+  // Existing source remains authoritative unless a user explicitly changes an item in this browser.
+  function queueItems(){
+    return [...rawItems,...queue.added.filter(r=>r&&/^vault_[a-f0-9]{20}$/.test(r.id)&&["movie","series"].includes(r.type)&&str(r.title))].map(r=>{
+      const o=Object.prototype.hasOwnProperty.call(queue.overrides,r.id)?queue.overrides[r.id]:null;
+      const next={...r};
+      if(o&&o.progressKnown===true){next.progressKnown=true;next.progress=Math.max(0,Math.min(100,Number(o.progress)||0));if(r.type==="series"){next.season=Math.max(1,Math.min(999,Number(o.season)||1));next.episode=Math.max(1,Math.min(9999,Number(o.episode)||1));delete next.currentSeason;delete next.currentEpisode;delete next.seriesProgress;}}
+      const item=normalizeItem(next);
+      if(o&&["need","downloaded","streaming","waiting","watched"].includes(o.status))item.status=o.status;
+      return item;
+    });
+  }
+  function match(work,items){
+    const exact=items.filter(i=>i.type===(work.kind==="filme"?"movie":"series")&&key(i.title)===key(work.title));
+    return exact.length===1?exact[0]:null;
+  }
+  function workFor(item){if(!catalog)return null;const a=catalog.works.filter(w=>(w.kind==="filme"?"movie":"series")===item.type&&key(w.title)===key(item.title));return a.length===1?a[0]:null}
+  function targetEpisode(item){
+    if(item.type!=="series"||item.progressKnown===false)return null;
+    const next=Number(item.progress)>=100?item.nextEpisode:item;
+    if(!next)return null;
+    const s=Number(next.season??next.currentSeason),e=Number(next.episode??next.currentEpisode);
+    return s>0&&e>0?"S"+String(s).padStart(2,"0")+"E"+String(e).padStart(2,"0"):null;
+  }
+  function targetDevices(item,work){const ep=targetEpisode(item);return ep?Object.keys(work.devices).filter(d=>work.devices[d].episodes.includes(ep)):[]}
+  function duplicateInfo(work){const ds=(catalog?.duplicate_candidates||[]).filter(d=>d.work_id===work.work_id);return {count:ds.length,bytes:ds.reduce((s,d)=>s+d.potential_redundant_bytes,0)}}
+  function importCatalog(data){const next=project(data);catalog=next;return write(vaultKey,next)}
+  function clearCatalog(){catalog=null;try{storage?.removeItem(vaultKey);return !!storage}catch{return false}}
+  function addToQueue(work){
+    if(match(work,queueItems()))return {changed:false,saved:true};
+    const id="vault_"+work.work_id;
+    if(queue.added.some(r=>r.id===id))return {changed:false,saved:true};
+    queue.added.push({id,type:work.kind==="filme"?"movie":"series",title:work.title,access:"downloaded",progressKnown:false,tags:work.year_hint?["ano-"+work.year_hint]:[]});
+    return {changed:true,saved:write(queueKey,queue)};
+  }
+  function status(id,s){if(!["need","downloaded","streaming","waiting","watched"].includes(s))return false;queue.overrides[id]={...(queue.overrides[id]||{}),status:s};return write(queueKey,queue)}
+  function progress(id,p,s,e){
+    if(!finite(p)||p>100||!finite(s)||!finite(e)||s<1||e<1||s>999||e>9999)throw Error("Progresso ou episódio inválido.");
+    queue.overrides[id]={progressKnown:true,progress:p,season:s,episode:e};
+    return write(queueKey,queue);
+  }
+  function removeAdded(id){if(!queue.added.some(r=>r.id===id))return false;queue.added=queue.added.filter(r=>r.id!==id);delete queue.overrides[id];return write(queueKey,queue)}
+  return {project,norm,match,workFor,targetEpisode,targetDevices,duplicateInfo,importCatalog,clearCatalog,queueItems,addToQueue,status,progress,removeAdded,get catalog(){return catalog}};
+};
+  let storage;try{storage=window.localStorage}catch{}
+  window.MOON_MEDIA_VAULT=factory(storage,window.WATCHLIST_NORMALIZE_ITEM,window.WATCHLIST_RAW_ITEMS);
 })();

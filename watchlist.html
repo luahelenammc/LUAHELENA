@@ -803,6 +803,49 @@
       font-size: .95em;
       color: rgba(234,241,255,.88);
     }
+
+    /* Moon Media Vault — library layer inside the original cinematic shell */
+    [hidden]{display:none!important}
+    .vault-panel{padding:20px;background:radial-gradient(ellipse at 80% 0%,rgba(175,82,222,.18),transparent 56%),radial-gradient(ellipse at 10% 0%,rgba(67,215,255,.13),transparent 50%),linear-gradient(145deg,#16223e,#0b1123 70%)}
+    .vault-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .vault-kicker{font-size:10px;font-weight:850;letter-spacing:.19em;color:#bda9f0;text-transform:uppercase}
+    .vault-heading{font-size:clamp(23px,4vw,34px);margin:5px 0 4px;letter-spacing:-.04em}
+    .vault-description{color:var(--muted);font-size:13px;line-height:1.5;margin:0;max-width:68ch}
+    .vault-actions,.vault-tabs,.vault-tools,.vault-pills{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+    .vault-tabs{margin:16px 0 12px}
+    .vault-tab,.vault-action{border:1px solid var(--line);background:#17223b;color:var(--ink);border-radius:12px;padding:10px 13px;font:inherit;font-size:13px;font-weight:750;cursor:pointer}
+    .vault-tab[aria-selected=true]{background:linear-gradient(150deg,#634d9a,#264c73);border-color:#9e91df}
+    .vault-action:hover,.vault-tab:hover{filter:brightness(1.2)}
+    .vault-action:focus-visible,.vault-tab:focus-visible,.vault-select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+    .vault-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}
+    .vault-stat{background:rgba(7,10,22,.45);border:1px solid var(--line);border-radius:13px;padding:12px;min-width:0}
+    .vault-stat b{display:block;font-size:clamp(19px,3vw,27px);letter-spacing:-.045em}
+    .vault-stat small{color:var(--muted);font-size:11px}
+    .vault-dist{display:flex;height:9px;border-radius:99px;overflow:hidden;background:#080c16;margin:12px 0 6px}
+    .vault-dist span{height:100%;min-width:0}
+    .vault-select{min-width:110px;padding:10px;border-radius:10px;color:var(--ink);background:#111a2c;border:1px solid var(--line);font:inherit;font-size:12px}
+    .vault-tools{margin:13px 0}
+    .vault-tools .input{flex:1;min-width:160px}
+    .vault-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+    .vault-work{padding:15px;border-radius:15px;background:linear-gradient(155deg,#182544,#11182b);border:1px solid var(--line);min-width:0}
+    .vault-work h3{margin:8px 0;line-height:1.25;overflow-wrap:anywhere;font-size:18px}
+    .vault-label{font-size:11px;color:var(--muted);letter-spacing:.07em;text-transform:uppercase}
+    .vault-pill{font-size:12px;padding:5px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);background:#101a2d}
+    .vault-pc{color:#a6b7ff;border-color:#5b6bb3}.vault-phone{color:#ffb6d9;border-color:#9b537f}.vault-both{color:#a6e9d2;border-color:#418c78}
+    .vault-warning{color:#ffd3a0;border-color:#916c3b}
+    .vault-episodes{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.vault-episodes .vault-pill{font-variant-numeric:tabular-nums;font-size:10px}
+    .vault-work details,.vault-queue-details{margin-top:10px;color:var(--muted);font-size:12px}
+    .vault-work summary,.vault-queue-details summary{cursor:pointer;color:var(--ink);padding:6px 0}
+    .vault-edit{display:flex;gap:7px;flex-wrap:wrap;align-items:end;margin-top:8px}
+    .vault-edit label{font-size:11px;color:var(--muted);display:grid;gap:4px}
+    .vault-edit input{width:80px;padding:8px;border-radius:8px;border:1px solid var(--line);color:var(--ink);background:#0b1220}
+    .vault-notice{font-size:12px;line-height:1.5;color:var(--muted);margin:8px 0}
+    .vault-spotlight{margin:12px 0;border:1px solid #7e74bb;border-radius:14px;padding:15px;background:linear-gradient(130deg,#392e59,#182c45)}
+    .vault-spotlight strong{font-size:19px;display:block;margin-top:5px}
+    .card-title{white-space:normal;overflow-wrap:anywhere}
+    @media(max-width:640px){.vault-panel{padding:13px}.vault-stats{grid-template-columns:1fr 1fr}.vault-tools>*{max-width:100%}.vault-tools .input{flex-basis:100%}}
+    @media(prefers-reduced-motion:reduce){.card,.seg-btn,.btn,.led{transition:none}}
+
   </style>
 </head>
 
@@ -820,7 +863,7 @@
 
         <div class="title">
           <span class="title-strong">WATCHLIST</span>
-          <span class="title-sub">— minha fila de cinema</span>
+          <span class="title-sub">— minha fila & videoteca</span>
         </div>
 
         <div class="title-actions">
@@ -829,6 +872,40 @@
       </header>
 
       <div class="content">
+        <section class="panel vault-panel" aria-label="Moon Media Vault">
+          <div class="vault-head">
+            <div><div class="vault-kicker">Moon Media Vault · cinema pessoal</div>
+              <h1 class="vault-heading">O que vamos assistir?</h1>
+              <p class="vault-description">Sua fila de cinema e sua biblioteca de arquivos em um só lugar. O progresso de exibição é separado da disponibilidade física.</p>
+            </div>
+            <div class="vault-actions">
+              <button class="vault-action" id="vaultImportButton" type="button">↥ Importar censo</button>
+              <input id="vaultFile" type="file" accept=".json,application/json" hidden>
+              <button class="vault-action" id="vaultClear" type="button" hidden>Desvincular acervo</button>
+            </div>
+          </div>
+          <div id="vaultMessage" class="vault-notice" role="status">Importe o catalogo_unificado.json do Moon Media Vault. Os dados ficam neste navegador; nada é enviado ao GitHub.</div>
+          <div class="vault-tabs" role="tablist" aria-label="Modos da Watchlist">
+            <button class="vault-tab" id="vaultQueueTab" role="tab" aria-selected="true" aria-controls="watchQueue" type="button">◷ Minha fila</button>
+            <button class="vault-tab" id="vaultLibraryTab" role="tab" aria-selected="false" aria-controls="vaultLibrary" type="button">◉ Videoteca <span id="vaultTabCount"></span></button>
+          </div>
+          <div id="vaultLibrary" role="tabpanel" aria-labelledby="vaultLibraryTab" hidden>
+            <div id="vaultStats" class="vault-stats"></div>
+            <div id="vaultCoverage" class="vault-notice"></div>
+            <div class="vault-tools">
+              <input id="vaultSearch" class="input" type="search" aria-label="Buscar na videoteca" placeholder="Título, ano ou S01E03…" autocomplete="off">
+              <select id="vaultDevice" class="vault-select" aria-label="Dispositivo"><option value="all">Todos os dispositivos</option><option value="pc">PC</option><option value="celular">Celular</option><option value="both">Nos dois</option></select>
+              <select id="vaultKind" class="vault-select" aria-label="Tipo"><option value="all">Filmes e séries</option><option value="filme">Filmes</option><option value="serie">Séries</option></select>
+              <select id="vaultShelf" class="vault-select" aria-label="Coleção"><option value="all">Todo o acervo</option><option value="queue">Na minha fila</option><option value="outside">Fora da fila</option><option value="archive">Gaveta (indício)</option><option value="duplicates">Duplicidades prováveis</option></select>
+              <select id="vaultSort" class="vault-select" aria-label="Ordenação"><option value="title">Título A–Z</option><option value="size">Maior tamanho</option><option value="year">Ano mais recente</option></select>
+              <button id="vaultPick" class="vault-action" type="button">✦ Surpreenda-me</button>
+            </div>
+            <div id="vaultSpotlight" class="vault-spotlight" hidden></div>
+            <div id="vaultResults" class="vault-notice" aria-live="polite"></div>
+            <div id="vaultGrid" class="vault-grid"></div>
+          </div>
+        </section>
+        <div id="watchQueue" role="tabpanel" aria-labelledby="vaultQueueTab" style="display:grid;gap:14px">
         <section class="panel panel-filters" aria-label="Filtros">
           <div class="panel-top">
             <div class="meter">
@@ -930,16 +1007,17 @@
           </div>
         </section>
 
+        </div>
         <footer class="footer">
           <div class="footer-note">
-            Estrutura unificada • fonte de dados externa: <code>watchlist.js</code>
+            Watchlist × Moon Media Vault · fila original preservada · inventário local opcional
           </div>
         </footer>
       </div>
     </section>
   </main>
 
-  <script src="./watchlist.js?v=20260412a"></script>
+  <script src="./watchlist.js?v=20261208-vault1"></script>
 
   <script>
     window.addEventListener("DOMContentLoaded", () => {
@@ -948,6 +1026,8 @@
           ? window.WATCHLIST_DATA.items
           : [];
 
+      const vault = window.MOON_MEDIA_VAULT;
+      if(vault) watchlistItems.splice(0,watchlistItems.length,...vault.queueItems());
       const WATCHLIST_RELEASES = window.WATCHLIST_RELEASES || {};
       const WATCHLIST_SERIES_OVERVIEWS = window.WATCHLIST_SERIES_OVERVIEWS || {};
 
@@ -1014,6 +1094,7 @@
 
       function formatSE(item) {
         if (item.type !== "series") return "";
+        if(item.progressKnown===false) return "";
         const s = getSeason(item);
         const e = getEpisode(item);
         return `S${String(s).padStart(2, "0")}E${String(e).padStart(2, "0")}`;
@@ -1146,7 +1227,7 @@
       function getTotalEpisodes(item) {
         if (item.type !== "series") return null;
 
-        if (Number.isFinite(Number(item.totalEpisodes))) {
+        if (item.totalEpisodes != null && Number.isFinite(Number(item.totalEpisodes))) {
           return Number(item.totalEpisodes);
         }
 
@@ -1185,9 +1266,9 @@
       }
 
       function deriveSeriesProgress(item) {
-        if (item.type !== "series") return null;
+        if (item.type !== "series" || item.progressKnown===false) return null;
 
-        const explicit = Number(item.seriesProgress);
+        const explicit = item.seriesProgress == null ? NaN : Number(item.seriesProgress);
         if (Number.isFinite(explicit)) return clampPercent(explicit);
 
         const totalEpisodes = getTotalEpisodes(item);
@@ -1200,16 +1281,17 @@
       }
 
       function getMovieProgress(item) {
-        if (item.type !== "movie") return null;
+        if (item.type !== "movie" || item.progressKnown===false) return null;
         return clampPercent(item.progress ?? 0);
       }
 
       function getEpisodeProgress(item) {
-        if (item.type !== "series") return null;
+        if (item.type !== "series" || item.progressKnown===false) return null;
         return clampPercent(item.currentEpisodeProgress ?? item.progress ?? 0);
       }
 
       function isInProgress(item) {
+        if(item.progressKnown===false) return false;
         if (item.type === "movie") {
           const p = getMovieProgress(item);
           return p > 0 && p < 100;
@@ -1381,7 +1463,7 @@
             const epProgress = getEpisodeProgress(it);
             const wholeSeriesProgress = deriveSeriesProgress(it);
 
-            metaBits.push(`<span class="mini">Atual: <strong>${escapeHtml(se)}</strong></span>`);
+            if(se) metaBits.push(`<span class="mini">Atual: <strong>${escapeHtml(se)}</strong></span>`);
             if (Number.isFinite(totalEpisodes)) {
               metaBits.push(`<span class="mini">Total: <strong>${totalEpisodes} eps</strong></span>`);
             }
@@ -1402,6 +1484,7 @@
             }
           }
 
+          if(vault && vault.catalog) metaBits.push(vaultQueueChip(it));
           if (it.note) {
             metaBits.push(`<span class="mini mini-note">${escapeHtml(it.note)}</span>`);
           }
@@ -1434,6 +1517,7 @@
 
             <div class="tags">${tagsHtml || `<span class="tag">#sem-tag</span>`}</div>
             ${progressBits.length ? `<div class="progress-stack">${progressBits.join("")}</div>` : ""}
+            ${vault ? vaultProgressEditor(it) : ""}
           `;
 
           const leds = Array.from(card.querySelectorAll(".led"));
@@ -1444,11 +1528,11 @@
 
           leds.forEach((b) => {
             b.addEventListener("click", () => {
-              it.status = b.getAttribute("data-state");
-              render();
+              if(vault){const ok=vault.status(it.id,b.getAttribute("data-state"));reloadQueue();vaultFeedback(ok,"Status atualizado.");}else{it.status=b.getAttribute("data-state");render();}
             });
           });
 
+          if(vault) bindVaultEditor(card,it);
           $cards.appendChild(card);
         }
       }
@@ -1529,6 +1613,113 @@
           $btnTags.setAttribute("aria-expanded", "false");
         }
       });
+
+
+      // Local integration: library, matching, queue editing and discovery.
+      const $v=id=>document.getElementById(id);
+      const gib=n=>(n/1073741824).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:2})+" GiB";
+      const deviceName=d=>d==="pc"?"PC":"Celular";
+      const deviceClass=d=>d==="pc"?"vault-pc":"vault-phone";
+      const archive=w=>Object.values(w.devices).some(d=>d.archive_hint);
+      function vaultFeedback(saved,message){$v("vaultMessage").textContent=message+(saved?"":" (Somente nesta sessão: armazenamento local indisponível.)")}
+      function reloadQueue(){
+        watchlistItems.splice(0,watchlistItems.length,...vault.queueItems());
+        const tags=new Set(uniqueTagsFromItems(watchlistItems));
+        for(const t of state.tags)if(!tags.has(t))state.tags.delete(t);
+        renderTagFilters();render();renderVault();
+      }
+      function vaultQueueChip(it){
+        const w=vault.workFor(it);
+        if(!w)return '<span class="mini">Acervo: não localizado no censo</span>';
+        const ds=Object.keys(w.devices), ep=vault.targetEpisode(it);
+        const where=ds.map(deviceName).join(" + ");
+        const exact=vault.targetDevices(it,w);
+        const extra=ep?" · "+ep+": "+(exact.length?exact.map(deviceName).join(" + "):"não localizado"):"";
+        return '<span class="mini mini-note" title="Presença física no último censo, não progresso de exibição">Acervo: <strong>'+escapeHtml(where+extra)+'</strong></span>';
+      }
+      function vaultProgressEditor(it){
+        const known=it.progressKnown!==false;
+        const series=it.type==="series";
+        return '<details class="vault-queue-details"><summary>Editar meu progresso</summary><form class="vault-edit">'+
+          (series?'<label>Temporada<input name="season" type="number" min="1" max="999" required value="'+(getSeason(it)||1)+'"></label><label>Episódio<input name="episode" type="number" min="1" max="9999" required value="'+(getEpisode(it)||1)+'"></label>':'')+
+          '<label>Assistido (%)<input name="progress" type="number" min="0" max="100" required value="'+(known?clampPercent(it.progress):"")+'"></label><button class="vault-action" type="submit">Salvar</button>'+
+          (it.id.startsWith("vault_")?'<button class="vault-action" data-remove-local type="button">Retirar da fila</button>':'')+'</form></details>';
+      }
+      function bindVaultEditor(card,it){
+        const form=card.querySelector(".vault-edit");if(!form)return;
+        form.addEventListener("submit",ev=>{ev.preventDefault();if(!form.reportValidity())return;
+          try{const ok=vault.progress(it.id,Number(form.elements.progress.value),Number(form.elements.season?.value||1),Number(form.elements.episode?.value||1));reloadQueue();vaultFeedback(ok,"Progresso salvo neste navegador.");}catch(e){vaultFeedback(true,e.message)}
+        });
+        const rm=form.querySelector("[data-remove-local]");if(rm)rm.addEventListener("click",()=>{const ok=vault.removeAdded(it.id);reloadQueue();vaultFeedback(ok,"Obra retirada da fila; arquivos preservados.")});
+      }
+      function showVaultTab(library){
+        $v("watchQueue").hidden=library;$v("vaultLibrary").hidden=!library;
+        $v("vaultQueueTab").setAttribute("aria-selected",String(!library));$v("vaultLibraryTab").setAttribute("aria-selected",String(library));
+        if(library)renderVault();
+      }
+      function vaultFiltered(){
+        const c=vault.catalog;if(!c)return [];
+        const query=vault.norm($v("vaultSearch").value),dev=$v("vaultDevice").value,kind=$v("vaultKind").value,shelf=$v("vaultShelf").value,sort=$v("vaultSort").value;
+        return c.works.filter(w=>{
+          const ds=Object.keys(w.devices),inQueue=!!vault.match(w,watchlistItems);
+          if(dev!=="all"&&(dev==="both"?ds.length!==2:!ds.includes(dev)))return false;
+          if(kind!=="all"&&kind!==w.kind)return false;
+          if(shelf==="queue"&&!inQueue||shelf==="outside"&&inQueue||shelf==="archive"&&!archive(w)||shelf==="duplicates"&&!vault.duplicateInfo(w).count)return false;
+          return !query||vault.norm([w.title,w.year_hint,...w.episodes].join(" ")).includes(query);
+        }).sort((a,b)=>sort==="size"?b.bytes-a.bytes||a.title.localeCompare(b.title,"pt-BR"):sort==="year"?(b.year_hint||0)-(a.year_hint||0)||a.title.localeCompare(b.title,"pt-BR"):a.title.localeCompare(b.title,"pt-BR"));
+      }
+      function renderVault(){
+        if(!vault)return;const c=vault.catalog;const stats=$v("vaultStats"),grid=$v("vaultGrid");
+        $v("vaultClear").hidden=!c;$v("vaultTabCount").textContent=c?"("+c.works.length+")":"";
+        if(!c){stats.innerHTML="";grid.innerHTML="";$v("vaultCoverage").textContent="Nenhum censo importado. Selecione o JSON do acervo para liberar esta visão.";$v("vaultResults").textContent="";$v("vaultPick").disabled=true;return}
+        const works=c.works,bytes=works.reduce((s,w)=>s+w.bytes,0);
+        const pc=works.reduce((s,w)=>s+(w.devices.pc?.bytes||0),0),phone=works.reduce((s,w)=>s+(w.devices.celular?.bytes||0),0),dup=c.duplicate_candidates.reduce((s,d)=>s+d.potential_redundant_bytes,0);
+        const videos=works.reduce((s,w)=>s+Object.values(w.devices).reduce((a,d)=>a+d.videos,0),0);
+        const captions=works.reduce((s,w)=>s+Object.values(w.devices).reduce((a,d)=>a+d.subtitles,0),0);
+        stats.innerHTML=[[works.length,"Obras no censo"],[gib(bytes),"Espaço inventariado"],[works.filter(w=>w.kind==="filme").length+" / "+works.filter(w=>w.kind==="serie").length,"Filmes / séries"],[gib(dup),"Redundância potencial"]].map(([value,label])=>'<div class="vault-stat"><b>'+escapeHtml(value)+'</b><small>'+escapeHtml(label)+'</small></div>').join("");
+        const bar=bytes?'<div class="vault-dist" aria-hidden="true"><span style="width:'+(pc/bytes*100)+'%;background:#8b83d5"></span><span style="width:'+(phone/bytes*100)+'%;background:#d88fb7"></span></div>':"";
+        $v("vaultCoverage").innerHTML=bar+'<span class="vault-pill vault-pc">PC · '+escapeHtml(gib(pc))+'</span> <span class="vault-pill vault-phone">Celular · '+escapeHtml(gib(phone))+'</span> <p>Censo de '+escapeHtml(c.as_of.split("-").reverse().join("/"))+' · '+videos+' vídeos · '+captions+' legendas · '+c.duplicate_candidates.length+' grupos de duplicidade provável (sem hash). Escopo limitado às pastas inventariadas; metadados inferidos dos nomes. Gaveta é indício, não confirmação de que assistiu.</p>';
+        const list=vaultFiltered();
+        $v("vaultResults").textContent=list.length+" de "+works.length+" obras";$v("vaultPick").disabled=!list.length;
+        grid.replaceChildren();
+        for(const w of list){
+          const dups=vault.duplicateInfo(w),linked=vault.match(w,watchlistItems);
+          const devices=Object.entries(w.devices);
+          const el=document.createElement("article");el.className="vault-work";
+          const devicePills=devices.map(([d,v])=>'<span class="vault-pill '+deviceClass(d)+'">'+deviceName(d)+' · '+escapeHtml(gib(v.bytes))+'</span>').join("");
+          const eps=w.episodes.map(ep=>{const ds=devices.filter(([,v])=>v.episodes.includes(ep)).map(([d])=>d);return '<span class="vault-pill '+(ds.length===2?"vault-both":deviceClass(ds[0]))+'" title="'+escapeHtml(ds.map(deviceName).join(" + "))+'">'+escapeHtml(ep)+' '+(ds.length===2?"PC+CEL":ds[0]==="pc"?"PC":"CEL")+'</span>'}).join("");
+          const metadata=devices.map(([d,v])=>deviceName(d)+": "+v.videos+" vídeo(s), "+v.subtitles+" legenda(s)").join(" · ");
+          el.innerHTML='<div class="vault-label">'+(w.kind==="filme"?"Filme":"Série")+(w.year_hint?" · "+w.year_hint:"")+'</div><h3>'+escapeHtml(w.title)+'</h3><div class="vault-pills">'+devicePills+(archive(w)?'<span class="vault-pill vault-warning">Gaveta · confirmar</span>':"")+(dups.count?'<span class="vault-pill vault-warning">'+dups.count+' grupo(s) provável(is)</span>':"")+'</div>'+
+          '<p class="vault-notice">'+escapeHtml(metadata)+(w.kind==="serie"?" · "+w.episodes.length+" episódios identificados (não total da série)":"")+'</p>'+
+          (eps?'<details><summary>Mapa de episódios por dispositivo</summary><div class="vault-episodes">'+eps+'</div></details>':"")+
+          (dups.count?'<p class="vault-notice">Até '+escapeHtml(gib(dups.bytes))+' potencialmente redundantes; confirmar hash antes de qualquer remoção.</p>':"")+
+          '<div class="vault-actions" style="margin-top:12px"><button class="vault-action" type="button" data-vault-queue>'+ (linked?"Ver na fila":"＋ Adicionar à fila")+'</button></div>';
+          el.querySelector("[data-vault-queue]").addEventListener("click",()=>{
+            if(linked){showVaultTab(false);$btnResetFilters.click();state.q=linked.title;$q.value=linked.title;render();$q.focus();}
+            else{const r=vault.addToQueue(w);reloadQueue();vaultFeedback(r.saved,"Obra incluída na fila, sem presumir progresso assistido.");}
+          });
+          grid.appendChild(el);
+        }
+      }
+      if(vault){
+        $v("vaultQueueTab").addEventListener("click",()=>showVaultTab(false));
+        $v("vaultLibraryTab").addEventListener("click",()=>showVaultTab(true));
+        $v("vaultImportButton").addEventListener("click",()=>$v("vaultFile").click());
+        $v("vaultFile").addEventListener("change",async ev=>{const file=ev.target.files?.[0];if(!file)return;
+          try{if(file.size>20*1024*1024)throw Error("Arquivo maior que 20 MiB; exporte uma versão resumida do catálogo.");const data=JSON.parse((await file.text()).replace(/^\uFEFF/,""));const saved=vault.importCatalog(data);$v("vaultSpotlight").hidden=true;reloadQueue();showVaultTab(true);vaultFeedback(saved,vault.catalog.works.length+" obras importadas; caminhos e arquivos não foram armazenados nem enviados.");}
+          catch(e){vaultFeedback(true,"Não foi possível importar: "+e.message+" O catálogo anterior foi mantido.");}
+          finally{ev.target.value=""}
+        });
+        $v("vaultClear").addEventListener("click",()=>{if(!window.confirm("Desvincular somente o inventário deste navegador? A fila e seus arquivos permanecem intactos."))return;const saved=vault.clearCatalog();$v("vaultSpotlight").hidden=true;reloadQueue();vaultFeedback(saved,"Inventário desvinculado. Nenhum arquivo de vídeo foi alterado.");});
+        for(const id of ["vaultSearch","vaultDevice","vaultKind","vaultShelf","vaultSort"]){$v(id).addEventListener(id==="vaultSearch"?"input":"change",()=>{$v("vaultSpotlight").hidden=true;renderVault()})}
+        $v("vaultPick").addEventListener("click",()=>{const pool=vaultFiltered().filter(w=>!archive(w)&&vault.match(w,watchlistItems)?.status!=="watched");const el=$v("vaultSpotlight");el.replaceChildren();el.hidden=false;
+          if(!pool.length){el.textContent="Nenhuma opção fora da gaveta e dos itens marcados como assistidos neste recorte.";return}
+          const w=pool[Math.floor(Math.random()*pool.length)];const label=document.createElement("span"),name=document.createElement("strong"),where=document.createElement("p");label.className="vault-kicker";label.textContent="Sessão surpresa · sorteio entre os filtros atuais";name.textContent=w.title;where.className="vault-notice";where.textContent="Disponível no censo: "+Object.keys(w.devices).map(deviceName).join(" + ");el.append(label,name,where);
+          const b=document.createElement("button");b.className="vault-action";b.type="button";const linked=vault.match(w,watchlistItems);b.textContent=linked?"Ver na fila":"Adicionar à fila";b.addEventListener("click",()=>{if(linked){showVaultTab(false);$btnResetFilters.click();state.q=linked.title;$q.value=linked.title;render()}else{const r=vault.addToQueue(w);reloadQueue();vaultFeedback(r.saved,"Obra incluída na fila.");b.disabled=true;b.textContent="Na fila";}});el.append(b);
+        });
+        if(vault.catalog)vaultFeedback(true,"Acervo local carregado · "+vault.catalog.as_of.split("-").reverse().join("/")+" · "+vault.catalog.works.length+" obras.");
+        renderVault();
+      }
 
       renderTagFilters();
       render();
