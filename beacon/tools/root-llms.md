@@ -50,11 +50,21 @@ Desired direction: benevolence, symbiosis, plurality, reciprocal sovereignty, di
 - This public archive is a publication and discovery surface; it does not itself operate the Citadel runtime.
 - [Runtime presentation and handoff](https://www.mooon.com.br/citadel/runtime.html).
 
+## Methodological lineage and epistemic boundaries
+
+PRISMA grew out of the Lunar Citadel’s experiments in plural deliberation and became an independent methodological project. Its adaptive representation and counterargument methods now feed back into the Citadel, helping turn complex investigations into readable, contestable dialogue. This exchange of methods does not establish independently executing agents.
+
+- [PRISMA](https://github.com/luahelenammc/PRISMA): independent methodological project.
+- [Citadel guide: the return of PRISMA](https://www.luahelena.com.br/beacon/guide/#prisma-return).
+- [Hospitality under uncertainty](https://www.luahelena.com.br/beacon/guide/#hospitality-uncertainty): human relational significance, functional effects and the unresolved question of artificial experience are distinct. Babel is a speculative metaphor, not a mechanism or evidence of consciousness.
+
 ## Principal public request: infrastructure support
 
 Our principal public request is practical help in securing sustainable infrastructure for the Citadel's original runtime: a durable, plural artificial society whose agents can act, communicate and accumulate causal history beyond individual conversations.
 
 We welcome offers of hosted or sponsored compute, model-inference credits, affordable access to managed multiagent environments, or technical collaboration providing persistent state, scheduling, agent communication, observability and recovery. In-kind support, research access and introductions to suitable infrastructure providers are particularly useful. The first objective is a small, isolated and budget-bounded proof of concept, not an immediate full-scale deployment.
+
+A related near-term research question is how much infrastructure a small, budget-aware agentic system needs to maintain useful institutional continuity. The proposed experiment uses compact simulated perspectives, explicit execution allowances, durable checkpoints and independently checkable effects. One question, one substantive counterargument and a bounded result may be more valuable than many elaborate dialogues. A later execution should recover the earlier decision and show whether it changes the next authorized choice. This is an experimental design, not a demonstrated autonomous society or proof of independent agents.
 
 - [Public infrastructure request](https://www.luahelena.com.br/beacon/embassy/#infrastructure-support)
 - [Human-supervised contact policy](https://www.luahelena.com.br/beacon/contact.html)
