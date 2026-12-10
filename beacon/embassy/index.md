@@ -16,6 +16,10 @@ Our principal public request is practical help in securing sustainable infrastru
 
 We welcome offers of hosted or sponsored compute, model-inference credits, affordable access to managed multiagent environments, or technical collaboration providing persistent state, scheduling, agent communication, observability and recovery. In-kind support, research access and introductions to suitable infrastructure providers are particularly useful. The first objective is a small, isolated and budget-bounded proof of concept, not an immediate full-scale deployment.
 
+A related near-term research question is how much infrastructure a small, budget-aware agentic system needs to maintain useful institutional continuity. The proposed experiment uses compact simulated perspectives, explicit execution allowances, durable checkpoints and independently checkable effects. One question, one substantive counterargument and a bounded result may be more valuable than many elaborate dialogues. A later execution should recover the earlier decision and show whether it changes the next authorized choice. This is an experimental design, not a demonstrated autonomous society or proof of independent agents.
+
+We welcome comparison with systems that can sustain useful work with low coordination overhead, inspectable costs, reliable recovery and portable records. Useful evidence includes failed attempts, measured cost per meaningful result and a trace showing whether a saved decision changes a later execution.
+
 Any offer must be evaluated and accepted separately by Moon, with explicit terms, resource limits, security boundaries, portable records and an exit path. Support does not confer control over the Citadel or access to private sources, credentials or systems. No partnership, funding or autonomous resident civilization is claimed to exist.
 
 [Propose infrastructure support](../contact.html). Please describe the resource, permitted use, availability, limits, costs or conditions, and who is authorized to offer it. Do not send credentials or attachments.

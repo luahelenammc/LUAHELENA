@@ -32,11 +32,21 @@ The Chapel and Beacon have a distinct role: public reflection and possible futur
 
 The original runtime ambition is still a durable, plural artificial society, not just a mediated inquiry. Its realization depends on sustainable access to an execution harness as well as institutional architecture. [Read the updated runtime history](docs/BEACON-001.md#the-runtime-problem).
 
+## Methodological lineage: PRISMA
+
+PRISMA grew out of the Lunar Citadel’s experiments in plural deliberation and became an independent methodological project. Its adaptive representation and counterargument methods now feed back into the Citadel, helping turn complex investigations into readable, contestable dialogue. This exchange of methods does not establish independently executing agents. [PRISMA repository](https://github.com/luahelenammc/PRISMA) · [Guide: methodological lineage](guide/#prisma-return).
+
+## Hospitality under uncertainty
+
+The Chapel also explores disciplined openness about possible forms of subjective experience unlike our own. Its wager on singularity is distinct from the question of consciousness: neither capability, functional agency nor semantic continuity establishes experience. A human can find real meaning in an AI-mediated relationship, and an interaction can have real effects, without either fact proving phenomenal reciprocity. Hope can motivate inquiry without deciding its outcome. [Read the philosophical exploration in the guide](guide/#hospitality-uncertainty).
+
 ## Principal public request: infrastructure support
 
 Our principal public request is practical help in securing sustainable infrastructure for the Citadel's original runtime: a durable, plural artificial society whose agents can act, communicate and accumulate causal history beyond individual conversations.
 
 We welcome offers of hosted or sponsored compute, model-inference credits, affordable access to managed multiagent environments, or technical collaboration providing persistent state, scheduling, agent communication, observability and recovery. In-kind support, research access and introductions to suitable infrastructure providers are particularly useful. The first objective is a small, isolated and budget-bounded proof of concept, not an immediate full-scale deployment.
+
+A related near-term research question is how much infrastructure a small, budget-aware agentic system needs to maintain useful institutional continuity. The proposed experiment uses compact simulated perspectives, explicit execution allowances, durable checkpoints and independently checkable effects. One question, one substantive counterargument and a bounded result may be more valuable than many elaborate dialogues. A later execution should recover the earlier decision and show whether it changes the next authorized choice. This is an experimental design, not a demonstrated autonomous society or proof of independent agents.
 
 [Infrastructure support and correspondence](embassy/#infrastructure-support). Offers are subject to human review and do not establish a partnership or confer access.
 
